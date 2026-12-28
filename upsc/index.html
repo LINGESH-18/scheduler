@@ -24,6 +24,7 @@ button{font:600 17px 'Source Sans 3',sans-serif;color:inherit;background:var(--b
 button:disabled{color:var(--soft);opacity:.45;cursor:default}
 #pick{margin-top:20px}.row{display:grid;grid-template-columns:52px 1fr 52px;gap:8px}
 .row button:not(#date){font-size:26px;line-height:1}#date{font-size:18px}#date::after{content:' ▾';color:var(--hot)}
+#scopes{display:flex;gap:6px;margin-top:12px}#scopes button{flex:1 1 auto;padding:0 6px;font-size:16px;min-height:44px}#scopes button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 #cal{border:1px solid var(--line);border-radius:10px;margin-top:8px;padding:10px}
 #cal .row{align-items:center;text-align:center;font-weight:600}
 .grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:8px;text-align:center}
@@ -33,22 +34,30 @@ button:disabled{color:var(--soft);opacity:.45;cursor:default}
 footer{padding:28px 0 40px}
 </style></head><body>
 <header><div class="in"><h1>UPSC current affairs</h1></div></header>
-<main class="in"><div id="pick" hidden><div class="row"><button id="older" aria-label="Previous day">‹</button><button id="date" aria-expanded="false" aria-controls="cal"></button><button id="newer" aria-label="Next day">›</button></div><div id="cal" hidden></div></div><section id="news"><p>Loading today's news</p></section></main>
+<main class="in"><div id="pick" hidden><div class="row"><button id="older" aria-label="Previous day">‹</button><button id="date" aria-expanded="false" aria-controls="cal"></button><button id="newer" aria-label="Next day">›</button></div><div id="cal" hidden></div><div id="scopes" role="group" aria-label="Type of news"></div></div><section id="news"><p>Loading today's news</p></section></main>
 <footer><p class="in"><small><strong>Made solely for learning and enlightenment. Free for personal study and non-commercial use only. No licence is offered for any other use.</strong> News links are picked automatically and belong to their owners. Not connected with UPSC.</small></p></footer>
 <script>
 {
 const $ = id => document.getElementById(id);
 const el = (tag, text) => { const node = document.createElement(tag); if (text != null) node.textContent = text; return node; };
 const at = text => { const [y, m, d] = text.split('-').map(Number); return new Date(y, m - 1, d); };
-let days = [];
+let days = [], scope = 'All';
+const SCOPES = ['All', 'National', 'International', 'State'];
 const draw = d => {
-  $('news').replaceChildren(...(d.news.length ? [] : [el('p', 'No news was collected for this day.')]), ...d.news.map(item => {
+  const news = d.news.filter(item => scope === 'All' || item.scope === scope);
+  $('scopes').replaceChildren(...SCOPES.map(name => {
+    const button = el('button', name);
+    button.setAttribute('aria-pressed', name === scope);
+    button.addEventListener('click', () => { scope = name; draw(d); $('scopes').children[SCOPES.indexOf(name)].focus(); });
+    return button;
+  }));
+  $('news').replaceChildren(...(news.length ? [] : [el('p', scope === 'All' ? 'No news was collected for this day.' : `No ${scope.toLowerCase()} news for this day. Try another day.`)]), ...news.map(item => {
     const story = el('article'), title = el('h3'), link = el('a', item.title);
     if (/^https:\/\//.test(item.url)) link.href = item.url;
     link.target = '_blank';
     link.rel = 'noopener';
     title.append(link);
-    story.append(title, ...(item.note ? [el('p', item.note)] : []), el('small', `${item.subject}, ${item.source}`));
+    story.append(title, ...(item.note ? [el('p', item.note)] : []), el('small', [item.scope, item.subject, item.source].filter(Boolean).join(', ')));
     return story;
   }));
 };

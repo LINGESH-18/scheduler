@@ -40,6 +40,12 @@ FEEDS = {
     "The Hindu, World": (HINDU.format("news/international"), 24),
     "Down To Earth": ("https://www.downtoearth.org.in/feed", 48),
     "Mongabay India": ("https://india.mongabay.com/feed/", 72),
+    "The Hindu, Tamil Nadu": (HINDU.format("news/national/tamil-nadu"), 24),
+    "The Hindu, Karnataka": (HINDU.format("news/national/karnataka"), 24),
+    "The Hindu, Kerala": (HINDU.format("news/national/kerala"), 24),
+    "The Hindu, Andhra Pradesh": (HINDU.format("news/national/andhra-pradesh"), 24),
+    "The Hindu, Telangana": (HINDU.format("news/national/telangana"), 24),
+    "The Hindu, Other States": (HINDU.format("news/national/other-states"), 36),
 }
 SUBJECTS = ("Polity", "Economy", "History and culture", "Geography", "Environment", "Science and tech", "World", "Security", "Society")
 PAPERS = ("Prelims", "GS1", "GS2", "GS3", "GS4", "Essay")
