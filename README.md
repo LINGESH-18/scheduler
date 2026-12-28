@@ -2,7 +2,7 @@
 
 Two pages that update every morning on GitHub, without a computer of your own being on:
 
-- `upsc/`: the topic of the day and news links
+- `upsc/`: daily current affairs links
 - `3d/`: projects and papers on LiDAR, point clouds, 3D reconstruction, NeRF, RANSAC and mmWave radar
 
 ## Set it up once
