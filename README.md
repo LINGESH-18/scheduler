@@ -2,7 +2,7 @@
 
 Two pages that update every morning on GitHub, without a computer of your own being on:
 
-- `upsc/`: topic, news links and practice questions
+- `upsc/`: the topic of the day and news links
 - `3d/`: projects and papers on LiDAR, point clouds, 3D reconstruction, NeRF, RANSAC and mmWave radar
 
 ## Set it up once
@@ -19,7 +19,6 @@ If `.github` did not upload, choose **Add file > Create new file**, name it `.gi
 
 - It runs at about 6:17 AM India time, with a second try at 9:47 AM. GitHub can start late.
 - If GitHub emails that the schedule was paused, open **Actions > Daily update** and enable it again.
-- To add questions, edit `upsc/bank.txt`: question, right answer, three wrong answers and the reason, separated by `|`. Groups `#0` to `#6` are Monday to Sunday.
 - The study plan is in `upsc/plan.json`. Exam dates are in `upsc/index.html`.
 
 ## Use
