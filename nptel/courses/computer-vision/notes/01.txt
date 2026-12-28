@@ -1,0 +1,35 @@
+What computer vision is, where it is used, why it is hard, and what this course covers.
+## What computer vision is | 3:21
+- Teaching a computer to understand images and videos the way people do.
+- People fill in missing details using what they know about the world. A computer finds this very hard.
+- It is treated today as a part of artificial intelligence.
+## Where it is used | 4:45
+- Face detection, self-driving vehicles, CCTV and medical imaging.
+- Factories, farming, banking (reading cheques) and shops without billing counters.
+- Drones and satellites: checking bridges and railway tracks, studying land use.
+- Reading text from images (OCR), one of its oldest successes.
+## Similar names | 9:56
+| Term | Meaning
+| Image processing | Low-level work on the image itself, such as finding edges
+| Computer vision | Understanding what the image shows
+| Machine vision | Vision used inside a larger machine or factory system
+## Why it is hard | 13:34
+- **Even human vision is puzzling.** Optical illusions show that we see things differently from what is really there.
+- **It is an ==inverse problem==.** We have the picture and must work out the 3D world behind it. Computer graphics is the ==forward== problem: we know the scene and create the picture.
+- **Information is missing or noisy.** Blur, dust and the sensor all add noise.
+- **Images hold a lot of data.** A 1 megapixel colour image has 3 million values.
+= 1,000,000 pixels × 3 colours = 3,000,000 values
+- **No complete model of human vision exists**, so there is nothing complete to copy.
+## Three branches | 24:30
+| Branch | Examples
+| Learning-based | Recognition, detection, segmentation, tracking
+| Geometry-based | Panorama stitching, structure from motion, 3D reconstruction
+| Physics-based | Light, colour, shading, reflection
+This course is about ==learning-based vision==.
+## What the course covers | 26:25
+- Traditional computer vision: filters, edges and features.
+- Neural networks and convolutional neural networks (CNNs).
+- Using CNNs for recognition, detection and segmentation.
+- Video, attention, and vision with language.
+- Generative models and learning from little data.
+You should already know basic machine learning, probability, linear algebra, calculus and Python.

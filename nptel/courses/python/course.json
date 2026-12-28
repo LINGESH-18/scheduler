@@ -1,0 +1,1583 @@
+{
+ "title": "The Joy of Computing using Python",
+ "subject": "Computer Science",
+ "teacher": "Prof. Sudarshan Iyengar, IIT Ropar",
+ "link": "https://nptel.ac.in/courses/106106182",
+ "videos": [
+  {
+   "number": 1,
+   "week": 1,
+   "title": "Introduction to Programming",
+   "optional": false,
+   "video": "Y3Ri2GdYfYg"
+  },
+  {
+   "number": 2,
+   "week": 1,
+   "title": "Why Programming?",
+   "optional": false,
+   "video": "LcbODok_y2E"
+  },
+  {
+   "number": 3,
+   "week": 1,
+   "title": "Programming for Everybody",
+   "optional": false,
+   "video": "jZ9CuztGX4s"
+  },
+  {
+   "number": 4,
+   "week": 1,
+   "title": "Any Prerequisites?",
+   "optional": false,
+   "video": "wpezXdKzNA0"
+  },
+  {
+   "number": 5,
+   "week": 1,
+   "title": "Where to start?",
+   "optional": false,
+   "video": "nFXPtr-VXSA"
+  },
+  {
+   "number": 6,
+   "week": 1,
+   "title": "Why do we have so many languages?",
+   "optional": false,
+   "video": "7xm0dcMBDSs"
+  },
+  {
+   "number": 7,
+   "week": 1,
+   "title": "How to go about programming?",
+   "optional": false,
+   "video": "aV6ZKQ9kkJU"
+  },
+  {
+   "number": 8,
+   "week": 1,
+   "title": "Why to learn programming?",
+   "optional": false,
+   "video": "zKODAsUk0IM"
+  },
+  {
+   "number": 9,
+   "week": 1,
+   "title": "What is programming?",
+   "optional": false,
+   "video": "DxRm8YWVHzE"
+  },
+  {
+   "number": 10,
+   "week": 1,
+   "title": "How to give instructions?",
+   "optional": false,
+   "video": "eH4TuyjhAsA"
+  },
+  {
+   "number": 11,
+   "week": 1,
+   "title": "Introduction to Scratch",
+   "optional": false,
+   "video": "hlgheNxTSvs"
+  },
+  {
+   "number": 12,
+   "week": 1,
+   "title": "Introduction to Loops",
+   "optional": false,
+   "video": "jFLCMFewIUc"
+  },
+  {
+   "number": 13,
+   "week": 1,
+   "title": "More about Loops",
+   "optional": false,
+   "video": "miUqfGZRuSY"
+  },
+  {
+   "number": 14,
+   "week": 1,
+   "title": "Solution to Looping Problem",
+   "optional": false,
+   "video": "0PNDKuOybxE"
+  },
+  {
+   "number": 15,
+   "week": 1,
+   "title": "Scratch : Animation 1",
+   "optional": false,
+   "video": "fzRvqU133Kk"
+  },
+  {
+   "number": 16,
+   "week": 1,
+   "title": "Scratch : Animation 2",
+   "optional": false,
+   "video": "1fYmA_-rGe4"
+  },
+  {
+   "number": 17,
+   "week": 1,
+   "title": "Scratch : Animation 3",
+   "optional": false,
+   "video": "PUb6FIuhy-A"
+  },
+  {
+   "number": 18,
+   "week": 1,
+   "title": "More on Scratch",
+   "optional": false,
+   "video": "CzDJGAEKO1I"
+  },
+  {
+   "number": 19,
+   "week": 2,
+   "title": "Introduction to Anaconda",
+   "optional": false,
+   "video": "MgEh_KsTs9c"
+  },
+  {
+   "number": 20,
+   "week": 2,
+   "title": "Installation of Anaconda",
+   "optional": false,
+   "video": "bHstZAcEbrI"
+  },
+  {
+   "number": 21,
+   "week": 2,
+   "title": "Introduction to Spyder IDE",
+   "optional": false,
+   "video": "DTntcbOLwuA"
+  },
+  {
+   "number": 22,
+   "week": 2,
+   "title": "Printing statements in Python",
+   "optional": false,
+   "video": "gECkqaOwyt0"
+  },
+  {
+   "number": 23,
+   "week": 2,
+   "title": "Understanding Variables in Python",
+   "optional": false,
+   "video": "60iAXH1sm-Y"
+  },
+  {
+   "number": 24,
+   "week": 2,
+   "title": "Executing a sequence of instructions in the Console",
+   "optional": false,
+   "video": "CYQCYvLE22Y"
+  },
+  {
+   "number": 25,
+   "week": 2,
+   "title": "Writing your First Program",
+   "optional": false,
+   "video": "cp4d6hIy76E"
+  },
+  {
+   "number": 26,
+   "week": 2,
+   "title": "Taking inputs from the user",
+   "optional": false,
+   "video": "MudYkQ44tDY"
+  },
+  {
+   "number": 27,
+   "week": 2,
+   "title": "Discount Calculation",
+   "optional": false,
+   "video": "MGze8yoi7-0"
+  },
+  {
+   "number": 28,
+   "week": 2,
+   "title": "Motivation to if condition",
+   "optional": false,
+   "video": "SEcZ_0OdUP4"
+  },
+  {
+   "number": 29,
+   "week": 2,
+   "title": "A reminder on how to deal with numbers",
+   "optional": false,
+   "video": "HOQIYlRkpbA"
+  },
+  {
+   "number": 30,
+   "week": 2,
+   "title": "Understanding if condition's working",
+   "optional": false,
+   "video": "ZfQYXJoAm5Y"
+  },
+  {
+   "number": 31,
+   "week": 2,
+   "title": "Realizing the importance of syntax and indentation",
+   "optional": false,
+   "video": "pmavoW419Yc"
+  },
+  {
+   "number": 32,
+   "week": 2,
+   "title": "Introductions to loops",
+   "optional": false,
+   "video": "LP0YELm6nds"
+  },
+  {
+   "number": 33,
+   "week": 2,
+   "title": "Loops: Sum of numbers",
+   "optional": false,
+   "video": "oRgpInTSlw4"
+  },
+  {
+   "number": 34,
+   "week": 2,
+   "title": "Loops: Sum of numbers (continued)",
+   "optional": false,
+   "video": "Cf4Zq8s-NqI"
+  },
+  {
+   "number": 35,
+   "week": 2,
+   "title": "Loops: Multiplication Tables",
+   "optional": false,
+   "video": "x5KVuqaYc-I"
+  },
+  {
+   "number": 36,
+   "week": 2,
+   "title": "Introduction to While Loop",
+   "optional": false,
+   "video": "whKYtLcLODo"
+  },
+  {
+   "number": 37,
+   "week": 3,
+   "title": "Lists Part 1 : Introduction",
+   "optional": false,
+   "video": "9kNDT-0yAEM"
+  },
+  {
+   "number": 38,
+   "week": 3,
+   "title": "Lists Part 2 : Manipulation",
+   "optional": false,
+   "video": "zBx7qwTIhf4"
+  },
+  {
+   "number": 39,
+   "week": 3,
+   "title": "Lists Part 3 : Operations",
+   "optional": false,
+   "video": "Pgd6nyFEjkY"
+  },
+  {
+   "number": 40,
+   "week": 3,
+   "title": "Lists Part 4 : Slicing",
+   "optional": false,
+   "video": "WWso6gVuKpI"
+  },
+  {
+   "number": 41,
+   "week": 3,
+   "title": "Loops and Conditionals : Fizzbuzz 01",
+   "optional": false,
+   "video": "p5sRw7EthBk"
+  },
+  {
+   "number": 42,
+   "week": 3,
+   "title": "Loops and Conditionals : Fizzbuzz 02",
+   "optional": false,
+   "video": "dV4mrxdKgsM"
+  },
+  {
+   "number": 43,
+   "week": 3,
+   "title": "Crowd Computing - Just estimate 01",
+   "optional": false,
+   "video": "cztEMfsIR6o"
+  },
+  {
+   "number": 44,
+   "week": 3,
+   "title": "Crowd Computing - Just estimate 02",
+   "optional": false,
+   "video": "dL6ruoA1Yv8"
+  },
+  {
+   "number": 45,
+   "week": 3,
+   "title": "Crowd Computing - Just estimate 03",
+   "optional": false,
+   "video": "S88tFEYRzgY"
+  },
+  {
+   "number": 46,
+   "week": 3,
+   "title": "Crowd Computing - Just estimate 04",
+   "optional": false,
+   "video": "Pb6S1qTESCU"
+  },
+  {
+   "number": 47,
+   "week": 3,
+   "title": "Crowd Computing - Just estimate 05",
+   "optional": false,
+   "video": "w_QjwZQ0oQU"
+  },
+  {
+   "number": 48,
+   "week": 3,
+   "title": "Crowd Computing - Just estimate 06",
+   "optional": false,
+   "video": "2n_Sn1XuYCw"
+  },
+  {
+   "number": 49,
+   "week": 3,
+   "title": "Permutations - Jumbled Words 01",
+   "optional": false,
+   "video": "BboTiRjTGn8"
+  },
+  {
+   "number": 50,
+   "week": 3,
+   "title": "Permutations - Jumbled Words 02",
+   "optional": false,
+   "video": "TEpp0qLGCGg"
+  },
+  {
+   "number": 51,
+   "week": 3,
+   "title": "Permutations - Jumbled Words 03",
+   "optional": false,
+   "video": "qSCIkNCB-I8"
+  },
+  {
+   "number": 52,
+   "week": 3,
+   "title": "Theory of Evolution 01",
+   "optional": false,
+   "video": "XfGyQrxl7oc"
+  },
+  {
+   "number": 53,
+   "week": 3,
+   "title": "Theory of Evolution 02",
+   "optional": false,
+   "video": "5JEofsqLqS8"
+  },
+  {
+   "number": 54,
+   "week": 3,
+   "title": "Theory of Evolution 03",
+   "optional": false,
+   "video": "KcjomiCezEE"
+  },
+  {
+   "number": 55,
+   "week": 3,
+   "title": "Theory of Evolution 04",
+   "optional": false,
+   "video": "VS_UsGVV-LA"
+  },
+  {
+   "number": 56,
+   "week": 4,
+   "title": "Practice is the key",
+   "optional": false,
+   "video": "ayTZyRoFglA"
+  },
+  {
+   "number": 57,
+   "week": 4,
+   "title": "Magic Square: Hit and Trial 01",
+   "optional": false,
+   "video": "tj4rcZHI1Ck"
+  },
+  {
+   "number": 58,
+   "week": 4,
+   "title": "Magic Square: Hit and Trial 02",
+   "optional": false,
+   "video": "NkqZFrWOdMc"
+  },
+  {
+   "number": 59,
+   "week": 4,
+   "title": "Magic Square: Hit and Trial 03",
+   "optional": false,
+   "video": "1s1OVLwFgbs"
+  },
+  {
+   "number": 60,
+   "week": 4,
+   "title": "Magic Square: Hit and Trial 04",
+   "optional": false,
+   "video": "F4-Zndy34bs"
+  },
+  {
+   "number": 61,
+   "week": 4,
+   "title": "Magic Square: Hit and Trial 05",
+   "optional": false,
+   "video": "OS0CFujizu8"
+  },
+  {
+   "number": 62,
+   "week": 4,
+   "title": "Let's program and play",
+   "optional": false,
+   "video": "Dn92h-q5Rj4"
+  },
+  {
+   "number": 63,
+   "week": 4,
+   "title": "Dobble Game - Spot the similarity 01",
+   "optional": false,
+   "video": "gsTBCQgt8nw"
+  },
+  {
+   "number": 64,
+   "week": 4,
+   "title": "Dobble Game - Spot the similarity 02",
+   "optional": false,
+   "video": "8k9sm2ygYyM"
+  },
+  {
+   "number": 65,
+   "week": 4,
+   "title": "Dobble Game - Spot the similarity 03",
+   "optional": false,
+   "video": "Ol6ZeA9Nzlo"
+  },
+  {
+   "number": 66,
+   "week": 4,
+   "title": "Dobble Game - Spot the similarity 04",
+   "optional": false,
+   "video": "ga4jgTT_Sb0"
+  },
+  {
+   "number": 67,
+   "week": 4,
+   "title": "What is your date of birth?",
+   "optional": false,
+   "video": "WSfJ6nxMEZg"
+  },
+  {
+   "number": 68,
+   "week": 4,
+   "title": "Birthday Paradox - Find your twin 01",
+   "optional": false,
+   "video": "eS7tkhf21_k"
+  },
+  {
+   "number": 69,
+   "week": 4,
+   "title": "Birthday Paradox - Find your twin 02",
+   "optional": false,
+   "video": "oEeTqcAjqVA"
+  },
+  {
+   "number": 70,
+   "week": 4,
+   "title": "Birthday Paradox - Find your twin 03",
+   "optional": false,
+   "video": "EJukJ0tNLB0"
+  },
+  {
+   "number": 71,
+   "week": 4,
+   "title": "Birthday Paradox - Find your twin 04",
+   "optional": false,
+   "video": "a_T0_fWkFlA"
+  },
+  {
+   "number": 72,
+   "week": 4,
+   "title": "Birthday Paradox - Find your twin 05",
+   "optional": false,
+   "video": "WRpRhiOci08"
+  },
+  {
+   "number": 73,
+   "week": 4,
+   "title": "What's your favourite movie?",
+   "optional": false,
+   "video": "qLJ_oiritrM"
+  },
+  {
+   "number": 74,
+   "week": 4,
+   "title": "Guess the Movie Name 01",
+   "optional": false,
+   "video": "uqf9B5MVmss"
+  },
+  {
+   "number": 75,
+   "week": 4,
+   "title": "Guess the Movie Name 02",
+   "optional": false,
+   "video": "1ZxBmbyZ_KI"
+  },
+  {
+   "number": 76,
+   "week": 4,
+   "title": "Guess the Movie Name 03",
+   "optional": false,
+   "video": "Ie-aB_EBlS0"
+  },
+  {
+   "number": 77,
+   "week": 4,
+   "title": "Guess the Movie Name 04",
+   "optional": false,
+   "video": "D4VZX0faUHA"
+  },
+  {
+   "number": 78,
+   "week": 4,
+   "title": "Guess the Movie Name 05",
+   "optional": false,
+   "video": "KaF6JvOq9-o"
+  },
+  {
+   "number": 79,
+   "week": 4,
+   "title": "Guess the Movie Name 06",
+   "optional": false,
+   "video": "4eWgDEKK8FA"
+  },
+  {
+   "number": 80,
+   "week": 5,
+   "title": "Introduction to Dictionaries",
+   "optional": false,
+   "video": "Aj7PwBI99A4"
+  },
+  {
+   "number": 81,
+   "week": 5,
+   "title": "Speech to Text : No need to write 01",
+   "optional": false,
+   "video": "quvfd66FLxM"
+  },
+  {
+   "number": 82,
+   "week": 5,
+   "title": "Speech to Text : No need to write 02",
+   "optional": false,
+   "video": "-hY2aPerPng"
+  },
+  {
+   "number": 83,
+   "week": 5,
+   "title": "Speech to Text : No need to write 03",
+   "optional": false,
+   "video": "SR21v3OpYEw"
+  },
+  {
+   "number": 84,
+   "week": 5,
+   "title": "Monte Hall : 3 doors and a twist 01",
+   "optional": false,
+   "video": "m7Qb-CRDq_c"
+  },
+  {
+   "number": 85,
+   "week": 5,
+   "title": "Monte Hall : 3 doors and a twist 02",
+   "optional": false,
+   "video": "ywS-SjrUnC0"
+  },
+  {
+   "number": 86,
+   "week": 5,
+   "title": "Rock, Paper and Scissor : Cheating not allowed !! 01",
+   "optional": false,
+   "video": "XziF0Yp8srQ"
+  },
+  {
+   "number": 87,
+   "week": 5,
+   "title": "Rock, Paper and Scissor : Cheating not allowed !! 02",
+   "optional": false,
+   "video": "r7qSK7whfl0"
+  },
+  {
+   "number": 88,
+   "week": 5,
+   "title": "Rock, Paper and Scissor : Cheating not allowed !! 03",
+   "optional": false,
+   "video": "agtTyYrfiCE"
+  },
+  {
+   "number": 89,
+   "week": 5,
+   "title": "Rock, Paper and Scissor : Cheating not allowed !! 04",
+   "optional": false,
+   "video": "Vhx1sgZ_BE4"
+  },
+  {
+   "number": 90,
+   "week": 5,
+   "title": "Sorting and Searching : 20 questions game 01",
+   "optional": false,
+   "video": "0RNxZW2M4tM"
+  },
+  {
+   "number": 91,
+   "week": 5,
+   "title": "Sorting and Searching : 20 questions game 02",
+   "optional": false,
+   "video": "BtTEm-DEmk4"
+  },
+  {
+   "number": 92,
+   "week": 5,
+   "title": "Sorting and Searching : 20 questions game 03",
+   "optional": false,
+   "video": "p3k0Odr4rjA"
+  },
+  {
+   "number": 93,
+   "week": 5,
+   "title": "Sorting and Searching : 20 questions game 04",
+   "optional": false,
+   "video": "b9L2RogQpAM"
+  },
+  {
+   "number": 94,
+   "week": 5,
+   "title": "Sorting and Searching : 20 questions game 05",
+   "optional": false,
+   "video": "5fB3T73RkIQ"
+  },
+  {
+   "number": 95,
+   "week": 5,
+   "title": "Sorting and Searching : 20 questions game 06",
+   "optional": false,
+   "video": "_7SKuUq4160"
+  },
+  {
+   "number": 96,
+   "week": 5,
+   "title": "Sorting and Searching : 20 questions game 07",
+   "optional": false,
+   "video": "Oy1_20yajJI"
+  },
+  {
+   "number": 97,
+   "week": 5,
+   "title": "Sorting and Searching : 20 questions game 08",
+   "optional": false,
+   "video": "F-xSBy2NbG8"
+  },
+  {
+   "number": 98,
+   "week": 6,
+   "title": "Substitution Cipher -The science of secrecy",
+   "optional": false,
+   "video": "44RKuWUWims"
+  },
+  {
+   "number": 99,
+   "week": 6,
+   "title": "Substitution Cipher -The science of secrecy 01",
+   "optional": false,
+   "video": "mJ1Nxr_Lkwk"
+  },
+  {
+   "number": 100,
+   "week": 6,
+   "title": "Substitution Cipher -The science of secrecy 02",
+   "optional": false,
+   "video": "RPaNdFXMdO4"
+  },
+  {
+   "number": 101,
+   "week": 6,
+   "title": "Substitution Cipher -The science of secrecy 03",
+   "optional": false,
+   "video": "yZ0Jzd-nVTU"
+  },
+  {
+   "number": 102,
+   "week": 6,
+   "title": "Tic Tac Toe - Down the memory Lane",
+   "optional": false,
+   "video": "Cz7KVjktivM"
+  },
+  {
+   "number": 103,
+   "week": 6,
+   "title": "Tic Tac Toe - Down the memory Lane 01",
+   "optional": false,
+   "video": "2filTThog-k"
+  },
+  {
+   "number": 104,
+   "week": 6,
+   "title": "Tic Tac Toe - Down the memory Lane 02",
+   "optional": false,
+   "video": "Kh5e82y6tQM"
+  },
+  {
+   "number": 105,
+   "week": 6,
+   "title": "Tic Tac Toe - Down the memory Lane 03",
+   "optional": false,
+   "video": "3epG2Jg3dr4"
+  },
+  {
+   "number": 106,
+   "week": 6,
+   "title": "Tic Tac Toe - Down the memory Lane 04",
+   "optional": false,
+   "video": "6c1OuAXqsDQ"
+  },
+  {
+   "number": 107,
+   "week": 6,
+   "title": "Tic Tac Toe - Down the memory Lane 05",
+   "optional": false,
+   "video": "LX9a1U1iH9I"
+  },
+  {
+   "number": 108,
+   "week": 6,
+   "title": "Recursion",
+   "optional": false,
+   "video": "vxTcUe_JKYY"
+  },
+  {
+   "number": 109,
+   "week": 6,
+   "title": "Recursion 01",
+   "optional": false,
+   "video": "Uo7RYqJaaRQ"
+  },
+  {
+   "number": 110,
+   "week": 6,
+   "title": "Recursion 02",
+   "optional": false,
+   "video": "j6HuycZCOlU"
+  },
+  {
+   "number": 111,
+   "week": 6,
+   "title": "Recursion 03",
+   "optional": false,
+   "video": "BdagGYfPIZo"
+  },
+  {
+   "number": 112,
+   "week": 6,
+   "title": "Recursion 04",
+   "optional": false,
+   "video": "kiJuWM6syz0"
+  },
+  {
+   "number": 113,
+   "week": 6,
+   "title": "Recursion 05",
+   "optional": false,
+   "video": "FaEFpSJqsvk"
+  },
+  {
+   "number": 114,
+   "week": 6,
+   "title": "Recursion 06",
+   "optional": false,
+   "video": "J0KjdWSaCog"
+  },
+  {
+   "number": 115,
+   "week": 7,
+   "title": "Snakes and Ladders - Not on the Board",
+   "optional": false,
+   "video": "MP4o4EAxiYg"
+  },
+  {
+   "number": 116,
+   "week": 7,
+   "title": "Snakes and Ladders - Not on the Board - Part 01",
+   "optional": false,
+   "video": "6B4Cuv4O-rs"
+  },
+  {
+   "number": 117,
+   "week": 7,
+   "title": "Snakes and Ladders - Not on the Board - Part 02",
+   "optional": false,
+   "video": "qSkTdTdn8Kw"
+  },
+  {
+   "number": 118,
+   "week": 7,
+   "title": "Snakes and Ladders - Not on the Board - Part 03",
+   "optional": false,
+   "video": "_rFzcv6f88Q"
+  },
+  {
+   "number": 119,
+   "week": 7,
+   "title": "Snakes and Ladders - Not on the Board - Part 04",
+   "optional": false,
+   "video": "HkjxHLCNafM"
+  },
+  {
+   "number": 120,
+   "week": 7,
+   "title": "Snakes and Ladders - Not on the Board - Part 05",
+   "optional": false,
+   "video": "k_A_WU_n3pw"
+  },
+  {
+   "number": 121,
+   "week": 7,
+   "title": "Snakes and Ladders - Not on the Board - Part 06",
+   "optional": false,
+   "video": "4Kw-FGZ-jcc"
+  },
+  {
+   "number": 122,
+   "week": 7,
+   "title": "Spiral Traversing - Let's Animate",
+   "optional": false,
+   "video": "HdQRlf0hQcI"
+  },
+  {
+   "number": 123,
+   "week": 7,
+   "title": "Spiral Traversing - Let's Animate - Part 01",
+   "optional": false,
+   "video": "VP5F1sf3rEw"
+  },
+  {
+   "number": 124,
+   "week": 7,
+   "title": "Spiral Traversing - Let's Animate - Part 02",
+   "optional": false,
+   "video": "45yVOy8deKY"
+  },
+  {
+   "number": 125,
+   "week": 7,
+   "title": "Spiral Traversing - Let's Animate - Part 03",
+   "optional": false,
+   "video": "YbpMbod3hMg"
+  },
+  {
+   "number": 126,
+   "week": 7,
+   "title": "Spiral Traversing - Let's Animate - Part 04",
+   "optional": false,
+   "video": "3CbibIc0BW4"
+  },
+  {
+   "number": 127,
+   "week": 7,
+   "title": "Spiral Traversing - Let's Animate - Part 05",
+   "optional": false,
+   "video": "gudmSh_4w_c"
+  },
+  {
+   "number": 128,
+   "week": 7,
+   "title": "Spiral Traversing - Let's Animate - Part 06",
+   "optional": false,
+   "video": "7gLCxoudOuU"
+  },
+  {
+   "number": 129,
+   "week": 7,
+   "title": "Spiral Traversing - Let's Animate - Part 07",
+   "optional": false,
+   "video": "Js3Aiq9J0fE"
+  },
+  {
+   "number": 130,
+   "week": 7,
+   "title": "GPS - Track the route",
+   "optional": false,
+   "video": "mxbY_GiURrs"
+  },
+  {
+   "number": 131,
+   "week": 7,
+   "title": "GPS - Track the route - Part 01",
+   "optional": false,
+   "video": "Krutoj_u7BQ"
+  },
+  {
+   "number": 132,
+   "week": 7,
+   "title": "GPS - Track the route - Part 02",
+   "optional": false,
+   "video": "0fOaqXnaSac"
+  },
+  {
+   "number": 133,
+   "week": 7,
+   "title": "GPS - Track the route - Part 03",
+   "optional": false,
+   "video": "P8MHKh0GSck"
+  },
+  {
+   "number": 134,
+   "week": 7,
+   "title": "GPS - Track the route - Part 04",
+   "optional": false,
+   "video": "ZdekJfGJgKs"
+  },
+  {
+   "number": 135,
+   "week": 8,
+   "title": "Tuples- Python Data Structure",
+   "optional": false,
+   "video": "BL5bAt8fgvU"
+  },
+  {
+   "number": 136,
+   "week": 8,
+   "title": "Lottery Simulation - Profit or Loss",
+   "optional": false,
+   "video": "2wpks9aRkjw"
+  },
+  {
+   "number": 137,
+   "week": 8,
+   "title": "Lottery Simulation - Profit or Loss - Part 01",
+   "optional": false,
+   "video": "n4Bn4NXUF0w"
+  },
+  {
+   "number": 138,
+   "week": 8,
+   "title": "Lottery Simulation - Profit or Loss - Part 02",
+   "optional": false,
+   "video": "ODw0wyYypTI"
+  },
+  {
+   "number": 139,
+   "week": 8,
+   "title": "Lottery Simulation - Profit or Loss - Part 03",
+   "optional": false,
+   "video": "bmRync0SmBw"
+  },
+  {
+   "number": 140,
+   "week": 8,
+   "title": "Lottery Simulation - Profit or Loss - Part 04",
+   "optional": false,
+   "video": "ZoNaV1A0NbI"
+  },
+  {
+   "number": 141,
+   "week": 8,
+   "title": "Lottery Simulation - Profit or Loss - Part 05",
+   "optional": false,
+   "video": "HsAbwEiaiIk"
+  },
+  {
+   "number": 142,
+   "week": 8,
+   "title": "Lottery Simulation - Profit or Loss - Part 06",
+   "optional": false,
+   "video": "bbEjuKilGC0"
+  },
+  {
+   "number": 143,
+   "week": 8,
+   "title": "Image Processing - Enhance your images",
+   "optional": false,
+   "video": "nChDjn00GdM"
+  },
+  {
+   "number": 144,
+   "week": 8,
+   "title": "Image Processing - Enhance your images - Part 01",
+   "optional": false,
+   "video": "4Gz30EAa-9s"
+  },
+  {
+   "number": 145,
+   "week": 8,
+   "title": "Image Processing - Enhance your images - Part 02",
+   "optional": false,
+   "video": "Jgy3bFULHco"
+  },
+  {
+   "number": 146,
+   "week": 8,
+   "title": "Image Processing - Enhance your images - Part 03",
+   "optional": false,
+   "video": "NCgsjWaqTDM"
+  },
+  {
+   "number": 147,
+   "week": 8,
+   "title": "Anagrams",
+   "optional": false,
+   "video": "C3Kx6bUWttA"
+  },
+  {
+   "number": 148,
+   "week": 8,
+   "title": "Anagrams - Part 01",
+   "optional": false,
+   "video": "tXWBJ3_ukJk"
+  },
+  {
+   "number": 149,
+   "week": 8,
+   "title": "Anagrams - Part 02",
+   "optional": false,
+   "video": "eJx-LXGtqv8"
+  },
+  {
+   "number": 150,
+   "week": 8,
+   "title": "Anagrams - Part 03",
+   "optional": false,
+   "video": "ZPgHeDyqp3Y"
+  },
+  {
+   "number": 151,
+   "week": 8,
+   "title": "Facebook Sentiment Analysis",
+   "optional": false,
+   "video": "qBzzxZpD-dw"
+  },
+  {
+   "number": 152,
+   "week": 8,
+   "title": "Facebook Sentiment Analysis - Part 01",
+   "optional": false,
+   "video": "dgtl2I02B4k"
+  },
+  {
+   "number": 153,
+   "week": 8,
+   "title": "Facebook Sentiment Analysis - Part 02",
+   "optional": false,
+   "video": "w4fX0Dwr7D4"
+  },
+  {
+   "number": 154,
+   "week": 8,
+   "title": "Facebook Sentiment Analysis - Part 03",
+   "optional": false,
+   "video": "-iDuzUo2ZwM"
+  },
+  {
+   "number": 155,
+   "week": 8,
+   "title": "Facebook Sentiment Analysis - Part 04",
+   "optional": false,
+   "video": "n10aiP7WvOo"
+  },
+  {
+   "number": 156,
+   "week": 9,
+   "title": "Natural Language Processing - Author Stylometry",
+   "optional": false,
+   "video": "h2Cwp-xFqXo"
+  },
+  {
+   "number": 157,
+   "week": 9,
+   "title": "Natural Language Processing - Author Stylometry - Part 01",
+   "optional": false,
+   "video": "DJLF6QxNDfk"
+  },
+  {
+   "number": 158,
+   "week": 9,
+   "title": "Natural Language Processing - Author Stylometry - Part 02",
+   "optional": false,
+   "video": "R_8-bvVDmIQ"
+  },
+  {
+   "number": 159,
+   "week": 9,
+   "title": "Natural Language Processing - Author Stylometry - Part 03",
+   "optional": false,
+   "video": "H4i6-QWmha4"
+  },
+  {
+   "number": 160,
+   "week": 9,
+   "title": "Natural Language Processing - Author Stylometry - Part 04",
+   "optional": false,
+   "video": "Aa1LjghZp14"
+  },
+  {
+   "number": 161,
+   "week": 9,
+   "title": "Natural Language Processing - Author Stylometry - Part 05",
+   "optional": false,
+   "video": "0wllcYvqSmo"
+  },
+  {
+   "number": 162,
+   "week": 9,
+   "title": "Natural Language Processing - Author Stylometry - Part 06",
+   "optional": false,
+   "video": "HcTe9J7noxw"
+  },
+  {
+   "number": 163,
+   "week": 9,
+   "title": "Natural Language Processing - Author Stylometry - Part 07",
+   "optional": false,
+   "video": "83AIyaxGRrs"
+  },
+  {
+   "number": 164,
+   "week": 9,
+   "title": "Natural Language Processing - Author Stylometry - Part 08",
+   "optional": false,
+   "video": "vD2vsB5amIE"
+  },
+  {
+   "number": 165,
+   "week": 9,
+   "title": "Natural Language Processing - Author Stylometry - Part 09",
+   "optional": false,
+   "video": "Bq32hmJ4TOU"
+  },
+  {
+   "number": 166,
+   "week": 9,
+   "title": "Natural Language Processing - Author Stylometry - Part 10",
+   "optional": false,
+   "video": "xmZaK649TC8"
+  },
+  {
+   "number": 167,
+   "week": 9,
+   "title": "Introduction to Networkx - Part 01",
+   "optional": false,
+   "video": "_AfhbYkLxzU"
+  },
+  {
+   "number": 168,
+   "week": 9,
+   "title": "Introduction to Networkx - Part 02",
+   "optional": false,
+   "video": "5XKtBRloTOg"
+  },
+  {
+   "number": 169,
+   "week": 9,
+   "title": "Six Degrees of Separation : Meet your favourites",
+   "optional": false,
+   "video": "VNkZd6EfrD4"
+  },
+  {
+   "number": 170,
+   "week": 9,
+   "title": "Six Degrees of Separation : Meet your favourites - Part 01",
+   "optional": false,
+   "video": "wJRRG_DF33w"
+  },
+  {
+   "number": 171,
+   "week": 9,
+   "title": "Six Degrees of Separation : Meet your favourites - Part 02",
+   "optional": false,
+   "video": "nr4qH9UFfT8"
+  },
+  {
+   "number": 172,
+   "week": 9,
+   "title": "Six Degrees of Separation : Meet your favourites - Part 03",
+   "optional": false,
+   "video": "mL8dz1nwsns"
+  },
+  {
+   "number": 173,
+   "week": 9,
+   "title": "Area Calculation - Don't Measure",
+   "optional": false,
+   "video": "TYATiOI8aYo"
+  },
+  {
+   "number": 174,
+   "week": 9,
+   "title": "Area Calculation - Don't Measure - Part 01",
+   "optional": false,
+   "video": "wNjztWWguFg"
+  },
+  {
+   "number": 175,
+   "week": 9,
+   "title": "Area Calculation - Don't Measure - Part 02",
+   "optional": false,
+   "video": "TLDAv0lhnFE"
+  },
+  {
+   "number": 176,
+   "week": 9,
+   "title": "Area Calculation - Don't Measure - Part 03",
+   "optional": false,
+   "video": "KLJNWlpwTWM"
+  },
+  {
+   "number": 177,
+   "week": 9,
+   "title": "Area Calculation - Don't Measure - Part 04",
+   "optional": false,
+   "video": "lyVe6XmKBlA"
+  },
+  {
+   "number": 178,
+   "week": 9,
+   "title": "Area Calculation - Don't Measure - Part 05",
+   "optional": false,
+   "video": "f4OC6DRrgjE"
+  },
+  {
+   "number": 179,
+   "week": 9,
+   "title": "Area Calculation - Don't Measure - Part 06",
+   "optional": false,
+   "video": "QTkGNW5FNR0"
+  },
+  {
+   "number": 180,
+   "week": 10,
+   "title": "FLAMES - Part 01",
+   "optional": false,
+   "video": "tdt4c0QQne0"
+  },
+  {
+   "number": 181,
+   "week": 10,
+   "title": "FLAMES - Part 02",
+   "optional": false,
+   "video": "kPW6dGD2rdE"
+  },
+  {
+   "number": 182,
+   "week": 10,
+   "title": "FLAMES - Part 03",
+   "optional": false,
+   "video": "jRRepQXmEzU"
+  },
+  {
+   "number": 183,
+   "week": 10,
+   "title": "FLAMES - Part 04",
+   "optional": false,
+   "video": "m-g5XAs60kY"
+  },
+  {
+   "number": 184,
+   "week": 10,
+   "title": "FLAMES - Part 05",
+   "optional": false,
+   "video": "Yx0F0ladw00"
+  },
+  {
+   "number": 185,
+   "week": 10,
+   "title": "FLAMES - Part 06",
+   "optional": false,
+   "video": "C2_EPxaX5cQ"
+  },
+  {
+   "number": 186,
+   "week": 10,
+   "title": "Data Compression - Part 01",
+   "optional": false,
+   "video": "xguCAgn7B8E"
+  },
+  {
+   "number": 187,
+   "week": 10,
+   "title": "Data Compression - Part 02",
+   "optional": false,
+   "video": "DhjQLYL0yX8"
+  },
+  {
+   "number": 188,
+   "week": 10,
+   "title": "Data Compression - Part 03",
+   "optional": false,
+   "video": "a1AhbREptWg"
+  },
+  {
+   "number": 189,
+   "week": 10,
+   "title": "Data Compression - Part 04",
+   "optional": false,
+   "video": "w1Imy31mgw4"
+  },
+  {
+   "number": 190,
+   "week": 10,
+   "title": "Data Compression - Part 05",
+   "optional": false,
+   "video": "Nxxek1O4zBo"
+  },
+  {
+   "number": 191,
+   "week": 11,
+   "title": "Browser Automation Watsapp using Python - Part 01",
+   "optional": false,
+   "video": "O28dbIS_ab0"
+  },
+  {
+   "number": 192,
+   "week": 11,
+   "title": "Browser Automation Watsapp using Python - Part 02",
+   "optional": false,
+   "video": "mBc05KPxOC4"
+  },
+  {
+   "number": 193,
+   "week": 11,
+   "title": "Browser Automation Watsapp using Python - Part 03",
+   "optional": false,
+   "video": "_1nCZgiyI7Y"
+  },
+  {
+   "number": 194,
+   "week": 11,
+   "title": "Browser Automation Watsapp using Python - Part 04",
+   "optional": false,
+   "video": "Zf7Wlijvc-0"
+  },
+  {
+   "number": 195,
+   "week": 11,
+   "title": "Fun with Calendar - Part 01",
+   "optional": false,
+   "video": "3zfWKjgcrzw"
+  },
+  {
+   "number": 196,
+   "week": 11,
+   "title": "Fun with Calendar - Part 02",
+   "optional": false,
+   "video": "9GAVOmhRZQU"
+  },
+  {
+   "number": 197,
+   "week": 11,
+   "title": "Fun with Calendar - Part 03",
+   "optional": false,
+   "video": "XvfUdetRkeU"
+  },
+  {
+   "number": 198,
+   "week": 11,
+   "title": "Fun with Calendar - Part 04",
+   "optional": false,
+   "video": "z2paK2Nu8PU"
+  },
+  {
+   "number": 199,
+   "week": 11,
+   "title": "Fun with Calendar - Part 05",
+   "optional": false,
+   "video": "9Eofab-3zxk"
+  },
+  {
+   "number": 200,
+   "week": 11,
+   "title": "Fun with Calendar - Part 06",
+   "optional": false,
+   "video": "Uzw1fbH9RnU"
+  },
+  {
+   "number": 201,
+   "week": 11,
+   "title": "Fun with Calendar - Part 07",
+   "optional": false,
+   "video": "uzHImodrlvs"
+  },
+  {
+   "number": 202,
+   "week": 11,
+   "title": "Fun with Calendar - Part 08",
+   "optional": false,
+   "video": "iEIB8KoAvF4"
+  },
+  {
+   "number": 203,
+   "week": 11,
+   "title": "Fun with Calendar - Part 09",
+   "optional": false,
+   "video": "HTXI59MHCCQ"
+  },
+  {
+   "number": 204,
+   "week": 11,
+   "title": "Fun with Calendar - Part 10",
+   "optional": false,
+   "video": "K5t9qexL1P8"
+  },
+  {
+   "number": 205,
+   "week": 11,
+   "title": "Fun with Calendar - Part 11",
+   "optional": false,
+   "video": "hbUVoV11X7A"
+  },
+  {
+   "number": 206,
+   "week": 11,
+   "title": "Fun with Calendar - Part 12",
+   "optional": false,
+   "video": "giy6ZHWYgKY"
+  },
+  {
+   "number": 207,
+   "week": 12,
+   "title": "Page Rank - How does Google Work ? - Part 01",
+   "optional": false,
+   "video": "Ron60ly97C0"
+  },
+  {
+   "number": 208,
+   "week": 12,
+   "title": "Page Rank - How does Google Work ? - Part 02",
+   "optional": false,
+   "video": "QA2wm3WHeaA"
+  },
+  {
+   "number": 209,
+   "week": 12,
+   "title": "Page Rank - How does Google Work ? - Part 03",
+   "optional": false,
+   "video": "UWQ5y2ZhHAg"
+  },
+  {
+   "number": 210,
+   "week": 12,
+   "title": "Page Rank - How does Google Work ? - Part 04",
+   "optional": false,
+   "video": "CgXkrjaox2I"
+  },
+  {
+   "number": 211,
+   "week": 12,
+   "title": "Page Rank - How does Google Work ? - Part 05",
+   "optional": false,
+   "video": "sxzaX602tJQ"
+  },
+  {
+   "number": 212,
+   "week": 12,
+   "title": "Page Rank - How does Google Work ? - Part 06",
+   "optional": false,
+   "video": "hwaxj74n7fA"
+  },
+  {
+   "number": 213,
+   "week": 12,
+   "title": "Page Rank - How does Google Work ? - Part 07",
+   "optional": false,
+   "video": "SuQEtCvPMaY"
+  },
+  {
+   "number": 214,
+   "week": 12,
+   "title": "Page Rank - How does Google Work ? - Part 08",
+   "optional": false,
+   "video": "pIiM_d6B-y8"
+  },
+  {
+   "number": 215,
+   "week": 12,
+   "title": "Page Rank - How does Google Work ? - Part 09",
+   "optional": false,
+   "video": "QitFfr-oKME"
+  },
+  {
+   "number": 216,
+   "week": 12,
+   "title": "Page Rank - How does Google Work ? - Part 10",
+   "optional": false,
+   "video": "VEjmzi57awE"
+  },
+  {
+   "number": 217,
+   "week": 12,
+   "title": "Page Rank - How does Google Work ? - Part 11",
+   "optional": false,
+   "video": "Kz_X4MgxL_g"
+  },
+  {
+   "number": 218,
+   "week": 12,
+   "title": "Page Rank - How does Google Work ? - Part 12",
+   "optional": false,
+   "video": "4pNRjURlyWQ"
+  },
+  {
+   "number": 219,
+   "week": 12,
+   "title": "Page Rank - How does Google Work ? - Part 13",
+   "optional": false,
+   "video": "khNXNOb91PU"
+  },
+  {
+   "number": 220,
+   "week": 12,
+   "title": "Page Rank - How does Google Work ? - Part 14",
+   "optional": false,
+   "video": "XFIzcLLOiR8"
+  },
+  {
+   "number": 221,
+   "week": 12,
+   "title": "Page Rank - How does Google Work ? - Part 15",
+   "optional": false,
+   "video": "7iE7CCZRPwQ"
+  },
+  {
+   "number": 222,
+   "week": 12,
+   "title": "Page Rank - How does Google Work ? - Part 16",
+   "optional": false,
+   "video": "V3PC0LEejRI"
+  },
+  {
+   "number": 223,
+   "week": 12,
+   "title": "Collatz Conjecture - Part 01",
+   "optional": false,
+   "video": "rIWFFDWzmO8"
+  },
+  {
+   "number": 224,
+   "week": 12,
+   "title": "Collatz Conjecture - Part 02",
+   "optional": false,
+   "video": "spBF9Z7GV3I"
+  },
+  {
+   "number": 225,
+   "week": 12,
+   "title": "JOC Conclusion",
+   "optional": false,
+   "video": "oeaRPhEYBBo"
+  }
+ ]
+}

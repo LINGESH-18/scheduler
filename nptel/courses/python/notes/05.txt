@@ -1,0 +1,6 @@
+Which language should a beginner choose?
+## Main points
+- The language matters less than ==programming logic==, which is how you think through a problem.
+- It is like speaking: knowing many languages is different from expressing yourself well.
+- Once your logic is good, you can learn other languages more easily.
+- This course uses ==Python==: easy to learn, and still powerful.

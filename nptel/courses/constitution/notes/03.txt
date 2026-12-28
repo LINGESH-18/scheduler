@@ -1,0 +1,33 @@
+How the Constitution changes through amendments, courts and the people.
+## The story of the basic structure | 3:01
+The government wanted land reform, but courts struck down some of those laws because property was then a fundamental right. Parliament amended the Constitution to protect the laws. So the question became: ==is there any limit to amending?==
+| Case | What the Supreme Court said
+| Earlier cases | Parliament can amend any part
+| Golaknath v. State of Punjab (1967) | Fundamental rights cannot be amended
+| ==Kesavananda Bharati v. State of Kerala (1973)== | Any part can be amended, but not in a way that destroys the basic structure
+- Kesavananda Bharati was decided 7 to 6 by 13 judges, the largest bench ever.
+- **The reason:** Parliament gets its power from the Constitution, so it cannot use that power to destroy it.
+- **In practice:** the rules on equality can be changed, but equality itself cannot be removed.
+## Is it hard to amend? | 3:01
+Not very. India had 104 amendments in about 70 years when this was recorded in 2020. The United States has had 27 in over 230 years.
+## Change through the courts | 15:16
+- The Constitution uses broad words such as equality and liberty. Judges decide what they mean today.
+- This keeps it up to date: a text from the age of telegrams can still work in the age of the internet.
+- ==Judicial review:== High Courts and the Supreme Court can cancel laws and government actions that break the Constitution.
+## Arguments against judicial review | 18:16
+- **Limited flexibility:** the text cannot be stretched to mean anything. For example, it mainly limits the State, not large private companies.
+- **Precedent:** courts follow earlier judgments, so the past still has a strong say.
+- **Judges are not elected.** They are chosen through the ==collegium==, a group of senior judges. If it repeats a name, the government has to accept it.
+- **Judges are hard to remove.** This protects their independence, but reduces accountability.
+- **Judges have personal views**, and are not special experts on moral questions.
+## How the courts are arranged
+= Supreme Court → High Courts → trial courts
+Lower courts must follow higher courts. In the Supreme Court, small benches follow larger ones.
+## The role of the people | 35:01
+People also shape what the Constitution means by voting, protesting, going to court, using RTI and commenting on draft laws.
+**Example: Section 377**, which made gay relationships a crime:
+| Year | What happened
+| 2009 | The Delhi High Court strikes it down for consenting adults
+| 2013 | The Supreme Court brings it back, and protests follow
+| 2017 | The right to privacy judgment criticises that decision
+| 2018 | The Supreme Court ends it for consenting adults

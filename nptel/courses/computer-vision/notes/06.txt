@@ -1,0 +1,39 @@
+An image can be seen as a mix of waves. This view makes some filtering faster and explains what blurring removes.
+## Where correlation is still useful | 0:55
+==Template matching:== slide a small picture over a big one to find where it appears. It works when the size, angle and look are similar.
+## Filters that are not linear | 2:31
+**Median filter:** sort the pixels in the window and take the middle one.
+- Best for ==salt and pepper noise== (random black and white dots). A Gaussian only smears the dots.
+Example: in 10, 10, 10, 10, 10, 11, 11, 11, 99 the 99 is noise. The median is 10, but the average is about 20.
+**Bilateral filter:** smooths an image but ==keeps edges sharp==.
+- A pixel counts less if it is far away, or if its brightness is very different from the centre pixel.
+- The weights change from place to place, unlike a Gaussian filter.
+## The Fourier idea | 11:47
+A signal can be written as a sum of sine waves of different frequencies.
+= wave = A · sin(ωt + φ)
+A is the amplitude (height), ω is the frequency, and φ is the phase (where the wave starts).
+Example: a square wave is built from f, 3f, 5f and so on, with smaller and smaller amplitudes.
+## Frequency in an image | 16:27
+- ==Low frequency:== brightness changes slowly, as in a clear sky.
+- ==High frequency:== brightness changes quickly, as at an edge.
+- In a Fourier picture, the centre dot is the average brightness. Dots farther out are higher frequencies.
+- The picture is mirrored around the centre, so each dot has a twin.
+- Vertical stripes in the image give dots along the horizontal line.
+## Magnitude and phase | 23:39
+= magnitude = √(Re^{2} + Im^{2})      phase = tan^{−1}(Im / Re)
+- Magnitude tells how much of each frequency there is.
+- Phase tells where each wave starts.
+- If you swap the phase of two images, each result looks more like the image that gave the ==phase==.
+## The convolution theorem | 26:32
+Convolution in the image is the same as multiplication in the frequency domain:
+= F(g * h) = F(g) · F(h)
+To filter with it: transform the image and the kernel, multiply them, then transform back.
+The ==Fast Fourier Transform (FFT)== makes this practical. For N values, the cost drops from N^{2} to N log N. It helps most with large filters.
+## Low pass and high pass | 31:28
+| Filter | Keeps | Example
+| Low pass | Slow changes | Gaussian blur
+| High pass | Fast changes | Edge filter
+A low-resolution image loses its high frequencies. We can still recognise it because our eyes rely a lot on the middle ones.
+## Hybrid images | 34:28
+Two images mixed so that you see one from close and the other from far.
+The lecture explains this as swapping magnitude and phase. The usual method is to add the low frequencies of one image to the high frequencies of the other.

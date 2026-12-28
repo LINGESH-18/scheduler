@@ -1,0 +1,134 @@
+{
+ "title": "Constitutional Studies",
+ "subject": "Law and Polity",
+ "teacher": "Prof. Sudhir Krishnaswamy and Prof. Aparna Chandra, NLSIU Bengaluru",
+ "link": "https://nptel.ac.in/courses/129106003",
+ "videos": [
+  {
+   "number": 1,
+   "week": 1,
+   "title": "Introduction to Constitutions",
+   "optional": false,
+   "video": "0DbQ_Eq8wJ0"
+  },
+  {
+   "number": 2,
+   "week": 1,
+   "title": "Why have a Constitution?",
+   "optional": false,
+   "video": "RdXVmWaF6w8"
+  },
+  {
+   "number": 3,
+   "week": 1,
+   "title": "Constitutional Change",
+   "optional": false,
+   "video": "u4vquruImkE"
+  },
+  {
+   "number": 4,
+   "week": 2,
+   "title": "How Should a Society Make a Constitution?",
+   "optional": false,
+   "video": "Kb9oFuDaVfQ"
+  },
+  {
+   "number": 5,
+   "week": 2,
+   "title": "Making India's Constitution",
+   "optional": false,
+   "video": "cDH8ZYZUxHo"
+  },
+  {
+   "number": 6,
+   "week": 3,
+   "title": "Purpose History Preamble",
+   "optional": false,
+   "video": "n0VqEjLKdv8"
+  },
+  {
+   "number": 7,
+   "week": 3,
+   "title": "Preamble Values Meaning",
+   "optional": false,
+   "video": "LDgz6EmZw54"
+  },
+  {
+   "number": 8,
+   "week": 4,
+   "title": "Citizenship: Basic Concepts",
+   "optional": false,
+   "video": "KDLvhXq6i7k"
+  },
+  {
+   "number": 9,
+   "week": 4,
+   "title": "Citizenship: Challenges and Future",
+   "optional": false,
+   "video": "JQFlCsnKSZ8"
+  },
+  {
+   "number": 10,
+   "week": 5,
+   "title": "Introduction to Fundamental Rights",
+   "optional": false,
+   "video": "8xe4ZvFIW5k"
+  },
+  {
+   "number": 11,
+   "week": 5,
+   "title": "Fundamental Rights",
+   "optional": false,
+   "video": "YOy2In3Mu6Y"
+  },
+  {
+   "number": 12,
+   "week": 6,
+   "title": "Right to Equality",
+   "optional": false,
+   "video": "BPsaLxf8Yz0"
+  },
+  {
+   "number": 13,
+   "week": 6,
+   "title": "Directive Principles of State Policy and Philosophical Principles",
+   "optional": false,
+   "video": "7Wllx0ufiZI"
+  },
+  {
+   "number": 14,
+   "week": 6,
+   "title": "Case Studies",
+   "optional": false,
+   "video": "KakovguRnTE"
+  },
+  {
+   "number": 15,
+   "week": 7,
+   "title": "Right to Life",
+   "optional": false,
+   "video": "hExkCbwzZfI"
+  },
+  {
+   "number": 16,
+   "week": 7,
+   "title": "Positive Life",
+   "optional": false,
+   "video": "cL2vLAFYt7Q"
+  },
+  {
+   "number": 17,
+   "week": 8,
+   "title": "Free Speech and Religious Freedom",
+   "optional": false,
+   "video": "dUX8LzODNpY"
+  },
+  {
+   "number": 18,
+   "week": 9,
+   "title": "Directive Principles of State Policy",
+   "optional": false,
+   "video": "JEay3YNPZd4"
+  }
+ ]
+}

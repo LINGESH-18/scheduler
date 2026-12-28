@@ -1,0 +1,14 @@
+Scratch is a simple tool where you join blocks to move a cat. Even an eight-year-old can use it.
+## First steps
+- Open scratch.mit.edu.
+- **Move 10 steps** moves the cat forward. Use −100 to move it back.
+- **Turn 15 degrees** turns the cat.
+- Join blocks together and they run ==one after another==, from top to bottom.
+## Why add "wait"
+The computer is so fast that you only see the final position. **Wait 1 second** between the blocks lets you see each step.
+## Example: walk in a square
+Do these three steps four times:
+= move 200 steps → wait 1 second → turn 90 degrees
+Four turns of 90 degrees make 360, so the cat ends where it started, facing the same way.
+## Remember
+Watching is not enough. Open Scratch and try it.

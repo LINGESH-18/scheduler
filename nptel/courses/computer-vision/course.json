@@ -1,0 +1,456 @@
+{
+ "title": "Deep Learning for Computer Vision",
+ "subject": "Computer Science",
+ "teacher": "Prof. Vineeth N Balasubramanian, IIT Hyderabad",
+ "link": "https://nptel.ac.in/courses/106106224",
+ "videos": [
+  {
+   "number": 1,
+   "week": 1,
+   "title": "Course Introduction",
+   "optional": false,
+   "video": "wXSmG9pxOlE"
+  },
+  {
+   "number": 2,
+   "week": 1,
+   "title": "History",
+   "optional": false,
+   "video": "1u4eOUXSlx4"
+  },
+  {
+   "number": 3,
+   "week": 1,
+   "title": "Image Formation",
+   "optional": true,
+   "video": "4pbPQwA1m0o"
+  },
+  {
+   "number": 4,
+   "week": 1,
+   "title": "Image Representation",
+   "optional": false,
+   "video": "PyoJdMrUMqI"
+  },
+  {
+   "number": 5,
+   "week": 1,
+   "title": "Linear Filtering",
+   "optional": false,
+   "video": "LiuMJvpSbOU"
+  },
+  {
+   "number": 6,
+   "week": 1,
+   "title": "Image in Frequency Domain",
+   "optional": false,
+   "video": "QdM-QariW30"
+  },
+  {
+   "number": 7,
+   "week": 1,
+   "title": "Image Sampling",
+   "optional": true,
+   "video": "nfEaPWZ_dRQ"
+  },
+  {
+   "number": 8,
+   "week": 2,
+   "title": "Edge Detection",
+   "optional": false,
+   "video": "9r8ph2pb9aw"
+  },
+  {
+   "number": 9,
+   "week": 2,
+   "title": "Scale Space, Image Pyramids and Filter Banks",
+   "optional": false,
+   "video": "f4mL4Thr9hc"
+  },
+  {
+   "number": 10,
+   "week": 2,
+   "title": "Feature Detectors : SIFT and Variants",
+   "optional": false,
+   "video": "gEoWMLXk0Ys"
+  },
+  {
+   "number": 11,
+   "week": 2,
+   "title": "Image Segmentation",
+   "optional": true,
+   "video": "0HbRnFTOOms"
+  },
+  {
+   "number": 12,
+   "week": 2,
+   "title": "Other Feature Spaces",
+   "optional": false,
+   "video": "hBMOK2YCpXc"
+  },
+  {
+   "number": 13,
+   "week": 2,
+   "title": "Human Visual System",
+   "optional": true,
+   "video": "WP6Viubo5b8"
+  },
+  {
+   "number": 14,
+   "week": 2,
+   "title": "From Edges to Blobs and Corners",
+   "optional": false,
+   "video": "1E44Sw8-RG0"
+  },
+  {
+   "number": 15,
+   "week": 3,
+   "title": "Neural Networks: A Review - Part 1",
+   "optional": false,
+   "video": "VOxWdQxWcLg"
+  },
+  {
+   "number": 16,
+   "week": 3,
+   "title": "Neural Networks: A Review - Part 2",
+   "optional": false,
+   "video": "SMRF9c-xAtY"
+  },
+  {
+   "number": 17,
+   "week": 3,
+   "title": "Feedforward Neural Networks and Backpropagation - Part 1",
+   "optional": false,
+   "video": "KuM8C6_XCTU"
+  },
+  {
+   "number": 18,
+   "week": 3,
+   "title": "Feedforward Neural Networks and Backpropagation - Part 2",
+   "optional": false,
+   "video": "uYpZyzxxyII"
+  },
+  {
+   "number": 19,
+   "week": 3,
+   "title": "Gradient Descent and Variants - Part 1",
+   "optional": false,
+   "video": "Azuoh-WlQuY"
+  },
+  {
+   "number": 20,
+   "week": 3,
+   "title": "Gradient Descent and Variants - Part 2",
+   "optional": false,
+   "video": "9zYxWHU9Ick"
+  },
+  {
+   "number": 21,
+   "week": 3,
+   "title": "Regularization in Neural Networks - Part 1",
+   "optional": false,
+   "video": "uJir_khrGBY"
+  },
+  {
+   "number": 22,
+   "week": 3,
+   "title": "Regularization in Neural Networks - Part 2",
+   "optional": false,
+   "video": "AGxz3mY7WZg"
+  },
+  {
+   "number": 23,
+   "week": 3,
+   "title": "Improving Training of Neural Networks - Part 1",
+   "optional": false,
+   "video": "mFIYldBMyEQ"
+  },
+  {
+   "number": 24,
+   "week": 3,
+   "title": "Improving Training of Neural Networks - Part 2",
+   "optional": false,
+   "video": "OiIVNcfruzE"
+  },
+  {
+   "number": 25,
+   "week": 4,
+   "title": "Convolutional Neural Networks: An Introduction - Part 01",
+   "optional": false,
+   "video": "cUBWTR3-bCc"
+  },
+  {
+   "number": 26,
+   "week": 4,
+   "title": "Convolutional Neural Networks: An Introduction - Part 02",
+   "optional": false,
+   "video": "jGbVN6LOYj4"
+  },
+  {
+   "number": 27,
+   "week": 4,
+   "title": "Backpropagation in CNNs",
+   "optional": false,
+   "video": "pp6LPJuw0Po"
+  },
+  {
+   "number": 28,
+   "week": 4,
+   "title": "CNN Architectures for Image Classification: AlexNet, VGG",
+   "optional": false,
+   "video": "1ic-vzTpJCE"
+  },
+  {
+   "number": 29,
+   "week": 5,
+   "title": "Evolution of CNN Architectures: InceptionNet, ResNet",
+   "optional": false,
+   "video": "Pls1_qRA0fY"
+  },
+  {
+   "number": 30,
+   "week": 5,
+   "title": "Newer and Recent CNN Architectures",
+   "optional": false,
+   "video": "_ermvion1M0"
+  },
+  {
+   "number": 31,
+   "week": 5,
+   "title": "Finetuning CNNs",
+   "optional": false,
+   "video": "A8MjQoeiSgo"
+  },
+  {
+   "number": 32,
+   "week": 5,
+   "title": "Visualizing CNNs",
+   "optional": false,
+   "video": "tmpzLPmMBD0"
+  },
+  {
+   "number": 33,
+   "week": 6,
+   "title": "CNNs for Object Detection: Pre-Deep Learning Era and Initial Steps",
+   "optional": false,
+   "video": "4o-4_VUwRKw"
+  },
+  {
+   "number": 34,
+   "week": 6,
+   "title": "CNNs for Object Detection: Two-Stage Models",
+   "optional": false,
+   "video": "XAZxEx8jI1w"
+  },
+  {
+   "number": 35,
+   "week": 6,
+   "title": "CNNs for Object Detection: Single-stage Models",
+   "optional": false,
+   "video": "kAbHOo5t2jM"
+  },
+  {
+   "number": 36,
+   "week": 6,
+   "title": "CNNs for Segmentation",
+   "optional": false,
+   "video": "nz5a6bxltFo"
+  },
+  {
+   "number": 37,
+   "week": 7,
+   "title": "Recurrent Neural Networks: Introduction",
+   "optional": false,
+   "video": "jPqmZSfr9_w"
+  },
+  {
+   "number": 38,
+   "week": 7,
+   "title": "Backpropagation in RNNs",
+   "optional": false,
+   "video": "vZQP26PHNOk"
+  },
+  {
+   "number": 39,
+   "week": 7,
+   "title": "LSTMs and GRUs",
+   "optional": false,
+   "video": "ArLRhvQ1usc"
+  },
+  {
+   "number": 40,
+   "week": 7,
+   "title": "Video Understanding using CNNs and RNNs",
+   "optional": false,
+   "video": "mHiCDj4hUsU"
+  },
+  {
+   "number": 41,
+   "week": 8,
+   "title": "Attention in Vision Models: An Introduction",
+   "optional": false,
+   "video": "gYACi7Tq1y4"
+  },
+  {
+   "number": 42,
+   "week": 8,
+   "title": "Soft and Hard Attention: Image Captioning",
+   "optional": false,
+   "video": "xuPite2wb8Q"
+  },
+  {
+   "number": 43,
+   "week": 8,
+   "title": "Additional Content: Beyond Captioning: Visual QA and Dialog",
+   "optional": false,
+   "video": "bxYkGKSCTlA"
+  },
+  {
+   "number": 44,
+   "week": 8,
+   "title": "Self-Attention and Transformers",
+   "optional": false,
+   "video": "NVkqsV8J4mc"
+  },
+  {
+   "number": 45,
+   "week": 9,
+   "title": "From Transformers to Vision Transformers",
+   "optional": false,
+   "video": "1lxocPBhn8Y"
+  },
+  {
+   "number": 46,
+   "week": 9,
+   "title": "Transformers for Detection",
+   "optional": false,
+   "video": "9lP99tPLCRw"
+  },
+  {
+   "number": 47,
+   "week": 9,
+   "title": "Transformers for Segmentation",
+   "optional": false,
+   "video": "N6XLRsZsHew"
+  },
+  {
+   "number": 48,
+   "week": 10,
+   "title": "Deep Generative Models: An Introduction",
+   "optional": false,
+   "video": "2UU3gaUyXmc"
+  },
+  {
+   "number": 49,
+   "week": 10,
+   "title": "Generative Adversarial Networks - Part 1",
+   "optional": false,
+   "video": "iU8SvG_0qYM"
+  },
+  {
+   "number": 50,
+   "week": 10,
+   "title": "Generative Adversarial Networks - Part 2",
+   "optional": false,
+   "video": "zLzuZ4mZ34w"
+  },
+  {
+   "number": 51,
+   "week": 10,
+   "title": "GAN Hacks and Improvements",
+   "optional": false,
+   "video": "KzMxhOvG0jM"
+  },
+  {
+   "number": 52,
+   "week": 10,
+   "title": "Variational Autoencoders",
+   "optional": false,
+   "video": "rbWHLSUVHSY"
+  },
+  {
+   "number": 53,
+   "week": 10,
+   "title": "VAEs and Disentanglement",
+   "optional": false,
+   "video": "58e_MOEse6Q"
+  },
+  {
+   "number": 54,
+   "week": 11,
+   "title": "Introduction to Diffusion Models and DDPMs - Part 1",
+   "optional": false,
+   "video": "RiDhcq0tPDY"
+  },
+  {
+   "number": 55,
+   "week": 11,
+   "title": "Introduction to Diffusion Models and DDPMs - Part 2",
+   "optional": false,
+   "video": "MayeYw8zDeQ"
+  },
+  {
+   "number": 56,
+   "week": 11,
+   "title": "Classifier and Classifier-Free Diffusion Guidance",
+   "optional": false,
+   "video": "90GlJcpMrm8"
+  },
+  {
+   "number": 57,
+   "week": 12,
+   "title": "Contrastive Learning and History in Face Understanding - Part 1",
+   "optional": false,
+   "video": "D9b7wkfneRo"
+  },
+  {
+   "number": 58,
+   "week": 12,
+   "title": "Contrastive Learning and History in Face Understanding - Part 2",
+   "optional": false,
+   "video": "GjZi2BkKkZk"
+  },
+  {
+   "number": 59,
+   "week": 12,
+   "title": "Self-Supervised Learning: SimCLR",
+   "optional": false,
+   "video": "zQWLXkIARr8"
+  },
+  {
+   "number": 60,
+   "week": 12,
+   "title": "Vision Language Models: Introduction and History",
+   "optional": false,
+   "video": "vqQJMYM8fgc"
+  },
+  {
+   "number": 61,
+   "week": 12,
+   "title": "CLIP: The Anchoring Inflection Point",
+   "optional": false,
+   "video": "g8q7h9N0MyE"
+  },
+  {
+   "number": 62,
+   "week": 12,
+   "title": "Beyond CLIP: BLIP, BLIP-2 and CoCA",
+   "optional": false,
+   "video": "M8vZ_alld5I"
+  },
+  {
+   "number": 63,
+   "week": 12,
+   "title": "From VLMs to Multimodal LLMs",
+   "optional": false,
+   "video": "kxnKDv1sYDk"
+  },
+  {
+   "number": 64,
+   "week": 12,
+   "title": "Course Conclusion",
+   "optional": false,
+   "video": "rWF78Ws_ydI"
+  }
+ ]
+}

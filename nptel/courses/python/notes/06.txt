@@ -1,0 +1,13 @@
+Why there is no single programming language.
+## Main points
+People made new languages as their needs changed.
+| Language | Known for
+| Fortran | Scientific work. The name means formula translator
+| COBOL | Business work
+| Pascal | General use
+| C | Powerful, but easy to make mistakes in
+| C++ | Adds ==objects==, which help organise large programs
+| Python | Made to be easy for people to read and write
+## Programming is getting easier
+- There is a lot of help online.
+- An ==IDE== (integrated development environment) points out mistakes while you type, like a spelling checker.

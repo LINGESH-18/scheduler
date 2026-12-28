@@ -1,0 +1,9 @@
+Can anyone learn to program? Yes.
+## Main points
+- Programming is mostly ==common sense and practice==, like learning to juggle.
+- It can be easier than learning a new language.
+## What puts people off
+- Starting with too many details.
+- Comparing themselves with someone who is already very good. Learn with people near your own level.
+## A better way
+Pick a problem, try to solve it, and learn each idea when you need it.

@@ -1,9 +1,10 @@
 # Daily learning pages
 
-Two pages that update every morning on GitHub, without a computer of your own being on:
+Two pages update every morning on GitHub, without a computer of your own being on. The notes do not change by themselves:
 
 - `upsc/`: daily current affairs links
 - `3d/`: projects and papers on LiDAR, point clouds, 3D reconstruction, NeRF, RANSAC and mmWave radar
+- `nptel/`: notes for NPTEL lecture videos, by subject, shared under CC BY-NC-SA. Notes are in `nptel/courses/`; run `python nptel/build.py` after changing them
 
 ## Set it up once
 

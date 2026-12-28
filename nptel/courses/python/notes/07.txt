@@ -1,0 +1,8 @@
+How to become good at programming.
+## Main points
+- You need two things: ==motivation and a lot of practice==. It is like learning to sing.
+- Take small steps. Do not start with something complicated.
+- Talk to others, take small challenges, and keep trying.
+- Many people give up because they feel discouraged, not because they cannot do it.
+## Is it only for computer students?
+No. Every field has data to study. For example, a nutrition expert can use a program to study what people eat and how their weight changes.

@@ -1,0 +1,5 @@
+A friendly start: why programming feels hard, and how this course will teach it.
+## Main points
+- Many people find programming hard because they were taught the ==rules first==, without any fun.
+- You learn better when you feel the need to write a program.
+- This course uses games, such as rock, paper, scissors, to create that need.
