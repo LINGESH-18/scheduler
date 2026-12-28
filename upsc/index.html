@@ -1,98 +1,19 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Daily UPSC study</title>
-<meta name="claude:search" content="A daily study page for the UPSC Civil Services exam. Each day has a topic to learn, news sorted by subject with links, practice questions that mark themselves, a CSAT question and a Mains question. A countdown to Prelims 2027 is drawn as pink answer-sheet bubbles. Also called a UPSC current affairs page, IAS planner or daily quiz.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A free daily UPSC study page: a topic, news, practice questions and a study plan up to Prelims 2027.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fde6ef" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#321826" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Daily UPSC study"><meta property="og:description" content="A topic, news and practice questions for each day up to Prelims 2027."><meta property="og:image" content="https://lingesh-18.github.io/Lidar/upsc/icon-512.png">
+<link rel="icon" href="icon-192.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#190d15);--ink:light-dark(#1a1f4d,#f5e6ee);--soft:light-dark(#5a5672,#c4a9b8);--field:light-dark(#fde6ef,#321826);--line:light-dark(#e9a5c2,#6b3a52);--hot:light-dark(#b3124f,#ff8ab5);--fill:light-dark(#1a1f4d,#ffc2d9);--on:light-dark(#fff,#190d15);--good:light-dark(#0b6b57,#7fe0c6)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.1;margin:0}
-h1{font-size:clamp(33px,5vw,50px)}h2{font-size:clamp(25px,3vw,33px)}h3{font-size:19px;line-height:1.3}
-p{margin:6px 0;max-width:68ch}
-.in{max-width:1180px;margin:auto;padding:0 max(16px,3vw)}
-header{background:var(--field);padding:28px 0}
-.top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px 48px;align-items:center}
-#left{font:700 clamp(56px,9vw,92px)/1 Archivo,sans-serif;color:var(--hot)}
-#dots{display:grid;grid-template-columns:repeat(21,1fr);gap:clamp(3px,.6vw,6px)}
-#dots i{aspect-ratio:1;border:1.5px solid var(--hot);border-radius:50%}
-#dots i.on{background:var(--fill);border-color:var(--fill)}
-nav{display:flex;gap:8px;overflow-x:auto;padding:14px 0}
-nav a,button,select{font:600 16px/1 'Source Sans 3',sans-serif;color:inherit;min-height:44px;border:1px solid var(--line);border-radius:22px;background:var(--bg);padding:0 16px;display:inline-flex;align-items:center;text-decoration:none;flex:none}
-button{cursor:pointer}button:disabled{opacity:.4;cursor:default}
-:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
-section{border-top:2px solid var(--line);padding:26px 0 32px}
-#pick{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:16px}
-a{color:var(--hot);text-underline-offset:3px}
-small{font-size:15px;color:var(--soft)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:22px 44px;margin-top:16px}
-li{margin:7px 0;max-width:68ch}
-label{display:flex;gap:12px;align-items:center;min-height:44px}
-label input{width:22px;height:22px;accent-color:var(--hot);flex:none}
-.q p{white-space:pre-line}
-.opt{display:flex;width:100%;gap:12px;border-radius:8px;margin:6px 0;padding:9px 12px;text-align:left;font-weight:400;line-height:1.35}
-.opt b{width:26px;height:26px;border:1.5px solid var(--hot);border-radius:50%;display:grid;place-items:center;font-size:14px;flex:none}
-.opt.mine b{background:var(--fill);color:var(--on);border-color:var(--fill)}
-.opt.right{border:2px solid var(--good);font-weight:600}
-.opt:disabled{opacity:1}
-summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;color:var(--hot)}
-</style></head><body>
-<header><div class="in top"><div><h1>Daily UPSC study</h1><p id="lead">Loading today's lesson</p><div id="left"></div><p id="until"></p><p id="apply"></p></div>
-<div><div id="dots" aria-hidden="true"></div><small>One bubble for each day from 28 December 2026 to Prelims</small></div></div></header>
-<main class="in"><nav aria-label="Sections"><a href="#topic">Topic</a><a href="#news">News</a><a href="#practice">Practice</a><a href="#mains">Mains answer</a><a href="#check">Checklist</a></nav>
-<div id="pick"><button id="older">Older</button><select id="day" aria-label="Choose a day"></select><button id="newer">Newer</button></div>
-<section id="topic"></section><section id="news"></section><section id="practice"></section><section id="mains"></section><section id="check"></section></main>
-<footer class="in"><p><small><strong>Made solely for learning and enlightenment. Free for personal study and non-commercial use only. No licence is offered for any other use.</strong> Please do not sell it or use it in paid courses. News, projects and papers belong to their owners; this page only links to them.</small></p><p><small>News links are picked automatically. The questions were prepared with AI and repeat after some weeks. They can contain mistakes, so check important facts in the source or your book. Exam dates are from the UPSC 2027 calendar; confirm them on <a href="https://upsc.gov.in">upsc.gov.in</a>. This page is not connected with UPSC. Your answers and ticks stay in this browser.</small></p></footer>
-<script>
-{
-const $=id=>document.getElementById(id),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
-const at=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)},gap=(a,b)=>Math.round((b-a)/864e5);
-const nice=s=>at(s).toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-const load=()=>{try{return JSON.parse(localStorage.getItem('upsc-study'))||{}}catch{return{}}};
-const memory=load(),keep=()=>{try{localStorage.setItem('upsc-study',JSON.stringify(memory))}catch{}};
-let days=[],now=0;
-const today=new Date();today.setHours(0,0,0,0);
-const start=at('2026-12-28'),prelims=at('2027-05-23'),mainsDay=at('2027-08-20');
-const goal=today<=prelims?prelims:mainsDay,left=gap(today,goal);
-$('left').textContent=Math.max(0,left);
-$('until').textContent=(left===1?'day':'days')+(goal===prelims?' to Prelims on 23 May 2027':' to Mains, from 20 August 2027');
-if(today<=at('2027-02-02'))$('apply').textContent='Applications are due to run from 13 January to 2 February 2027.';
-for(let i=0,n=gap(start,prelims);i<n;i++)$('dots').append(el('i',null,i<gap(start,today)?'on':''));
-const list=(items,tag='ul')=>{const u=el(tag);u.append(...items.map(x=>el('li',x)));return u};
-const question=(item,key,number)=>{
-  const box=el('div',null,'q'),saved=memory[key];
-  box.append(el('h3',number),el('p',item.q));
-  item.options.forEach((text,i)=>{
-    const b=el('button',null,'opt');b.append(el('b','ABCD'[i]),el('span',text));
-    if(saved!=null){b.disabled=true;if(i===saved)b.classList.add('mine');if(i===item.answer)b.classList.add('right')}
-    b.addEventListener('click',()=>{memory[key]=i;keep();practice()});box.append(b)});
-  if(saved!=null){const p=el('p',(saved===item.answer?'Correct. ':'Not correct. The answer is '+'ABCD'[item.answer]+'. ')+item.why);p.setAttribute('role','status');box.append(p)}
-  return box};
-const practice=()=>{
-  const d=days[now],keys=d.mcq.map((_,i)=>d.day+'-q'+i),done=keys.filter(k=>memory[k]!=null),right=keys.filter((k,i)=>memory[k]===d.mcq[i].answer).length;
-  const grid=el('div',null,'grid');
-  grid.append(...d.mcq.map((x,i)=>question(x,keys[i],'Question '+(i+1))),question(d.csat,d.day+'-csat','CSAT question'));
-  const again=el('button','Clear my answers');again.disabled=!done.length&&memory[d.day+'-csat']==null;
-  again.addEventListener('click',()=>{for(const k of[...keys,d.day+'-csat'])delete memory[k];keep();practice()});
-  $('practice').replaceChildren(el('h2','Practice questions'),el('p',done.length?`${right} of ${done.length} correct. Prelims marks: ${(right*2-(done.length-right)*2/3).toFixed(2)} of ${done.length*2}, with one-third taken off for wrong answers.`:'Tap an answer to see if it is right and why.'),grid,again)};
-const draw=()=>{
-  const d=days[now];$('day').value=d.day;$('older').disabled=now>=days.length-1;$('newer').disabled=!now;
-  $('lead').textContent=nice(d.day)+': '+d.subject;
-  $('topic').replaceChildren(el('h2',d.topic),...(d.points.length?[list(d.points)]:[]),el('p','Read: '+d.read));
-  const grid=el('div',null,'grid');
-  grid.append(...d.news.map(x=>{const b=el('article'),a=el('a','Read in '+x.source);if(/^https:\/\//.test(x.url))a.href=x.url;a.target='_blank';a.rel='noopener';b.append(el('small',x.subject+' · '+x.papers.join(', ')),el('h3',x.title),...(x.note?[el('p',x.note)]:[]),a);return b}));
-  $('news').replaceChildren(el('h2','News to know'),grid);
-  practice();
-  const more=el('details');more.append(el('summary','Show points to include'),list(d.mains.points));
-  $('mains').replaceChildren(el('h2','Write one Mains answer'),el('p',d.mains.q),el('small',d.mains.paper+' · about 250 words in 11 minutes'),more);
-  const tasks=['Studied the topic: '+d.topic,'Read the news and made short notes','Answered the practice questions','Wrote the Mains answer','Did 30 minutes of CSAT','Studied my optional subject','Revised yesterday’s work'];
-  $('check').replaceChildren(el('h2','Checklist'),...tasks.map((t,i)=>{const l=el('label'),c=el('input'),k=d.day+'-t'+i;c.type='checkbox';c.id=k;c.checked=!!memory[k];c.addEventListener('change',()=>{memory[k]=c.checked;keep()});l.append(c,el('span',t));return l}))};
-const move=i=>{now=i;draw()};
-$('older').addEventListener('click',()=>move(now+1));$('newer').addEventListener('click',()=>move(now-1));
-$('day').addEventListener('change',e=>move(days.findIndex(d=>d.day===e.target.value)));
-fetch('days.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(x=>{days=x;$('day').append(...days.map(d=>Object.assign(el('option',nice(d.day)),{value:d.day})));draw()}).catch(()=>{$('lead').textContent='The lesson did not load. Reload the page to try again.'});
-}
-</script></body></html>
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="bar"><div class="in"><h1>Daily UPSC study</h1>
+<nav class="tabs" aria-label="Sections"><a href="#today">Today</a><a href="#news">News</a><a href="#practice">Practice</a><a href="#plan">Plan</a></nav>
+<button class="icon" id="theme" aria-label="Switch light or dark"><svg viewBox="0 0 24 24"><path d="M20 14A8 8 0 1110 4a7 7 0 0010 10z"/></svg></button>
+<button class="icon" id="share" aria-label="Share this page"><svg viewBox="0 0 24 24"><path d="M12 15V4M8 8l4-4 4 4M5 13v7h14v-7"/></svg></button></div></header>
+<main><div id="hero"></div><div id="today"><p class="in">Loading today's lesson</p></div><div id="news"></div><div id="practice"></div><div id="plan"></div></main>
+<footer class="in"><p><small><strong>Made solely for learning and enlightenment. Free for personal study and non-commercial use only. No licence is offered for any other use.</strong> Please do not sell it or use it in paid courses. News belongs to its owners; this page only links to it.</small></p>
+<p><small>News links are picked automatically. The questions were prepared with AI and repeat after some weeks. They can contain mistakes, so check important facts in your book. Confirm exam dates on <a href="https://upsc.gov.in">upsc.gov.in</a>. Not connected with UPSC. Your answers and progress stay in this browser.</small></p></footer>
+<div id="toast" role="status"></div>
+<script src="page.js"></script></body></html>
