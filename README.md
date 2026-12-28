@@ -8,11 +8,11 @@ Two pages update every morning on GitHub, without a computer of your own being o
 
 ## Set it up once
 
-1. Sign in to GitHub with your own personal account and create a **public** repository named `Lidar`. Leave it empty.
+1. Sign in to GitHub with your own personal account and create a **public** repository named `scheduler`. Leave it empty.
 2. Open **Settings > Pages** and set **Source** to **GitHub Actions**.
 3. On the repository's main page choose **uploading an existing file**. Drag in everything inside this folder, including the `.github` folder, and commit to `main`.
 4. Open **Actions > Daily update** and wait for the green tick, about 5 minutes. If it did not start, press **Run workflow**.
-5. Your links are `https://lingesh-18.github.io/Lidar/upsc/` and `https://lingesh-18.github.io/Lidar/3d/`.
+5. Your links are `https://lingesh-18.github.io/scheduler/upsc/` and `https://lingesh-18.github.io/scheduler/3d/`.
 
 If `.github` did not upload, choose **Add file > Create new file**, name it `.github/workflows/update.yml`, and paste in the contents of that file.
 
