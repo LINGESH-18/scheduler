@@ -24,4 +24,4 @@ If `.github` did not upload, choose **Add file > Create new file**, name it `.gi
 
 ## Use
 
-Free for personal study and non-commercial use only. Please do not sell it or use it in paid courses. News, projects and papers belong to their owners; these pages only link to them. Not connected with UPSC.
+Made solely for learning and enlightenment. Free for personal study and non-commercial use only. No licence is offered for any other use. Please do not sell it or use it in paid courses. News, projects and papers belong to their owners; these pages only link to them. Not connected with UPSC.
