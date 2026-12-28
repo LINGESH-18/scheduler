@@ -21,3 +21,7 @@ If `.github` did not upload, choose **Add file > Create new file**, name it `.gi
 - If GitHub emails that the schedule was paused, open **Actions > Daily update** and enable it again.
 - To add questions, edit `upsc/bank.txt`: question, right answer, three wrong answers and the reason, separated by `|`. Groups `#0` to `#6` are Monday to Sunday.
 - The study plan is in `upsc/plan.json`. Exam dates are in `upsc/index.html`.
+
+## Use
+
+Free for personal study and non-commercial use only. Please do not sell it or use it in paid courses. News, projects and papers belong to their owners; these pages only link to them. Not connected with UPSC.
