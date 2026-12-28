@@ -28,6 +28,7 @@ NOISE = re.compile(r"\blive\b|quiz|\bwatch\b|horoscope|aspirants|topper|answers 
 LIMITS = {"Indian Express, UPSC": 3, "Indian Express, Explained": 3, "The Hindu, Editorial": 2, "The Hindu, National": 4, "The Hindu, World": 4}
 SCOPE_LIMITS = {"National": 8, "International": 5, "State": 5}
 STATES = re.compile(r"\b(andhra|arunachal|assam|bihar|chhattisgarh|delhi|goa|gujarat|haryana|himachal|jharkhand|karnataka|keralam?|madhya pradesh|maharashtra|manipur|meghalaya|mizoram|nagaland|odisha|punjab|rajasthan|sikkim|tamil nadu|t\.n\.|telangana|tripura|uttar pradesh|uttarakhand|(?:west )?bengal|jammu|kashmir|j&k|ladakh|lakshadweep|puducherry|andaman|nicobar)\b", re.I)
+STATE_FEEDS = {f"The Hindu, {name}" for name in ("Tamil Nadu", "Karnataka", "Kerala", "Andhra Pradesh", "Telangana", "Other States")}
 ABROAD = re.compile(r"\b(u\.?s\.?a?|america|trump|china|chinese|pakistan|bangladesh|dhaka|hasina|sri lankan?|nepal|bhutan|myanmar|maldives|afghanistan|russian?|ukraine|israel|gaza|iran|iraq|syria|saudi|japan|korean?|canada|cuba|u\.?k\.?|britain|european?|eu|france|germany|spain|africa|brazil|australia|u\.?n\.?|who|imf|wto|g20|brics|quad|nato|world bank)\b", re.I)
 STATE_NEWS = re.compile(r"drought|flood|cyclone|water|river|dam\b|pollut|forest|wildlife|tiger|elephant|tribal|tribe|outbreak|fever|nipah|disease|health scheme|\bbill\b|policy|scheme|census|reservation|heritage|archaeolog|inscription|\bgi tag\b|subsidy|crop|farmers|irrigation|solar|high court|panchayat|municipal|award|budget|literacy|jallikattu|fishermen", re.I)
 LOCAL_NOISE = re.compile(r"\bheld\b|ganja|robber|accident|seized|gambling|\braid|protest week|demand to|statue|party|congress|bjp|\btdp\b|dmk|\bvs\b|festive|temple crowd", re.I)
@@ -53,10 +54,10 @@ def find_scope(item):
     headline = item["headline"]
     if "/international/" in item["url"] or item["feed"] == "The Hindu, World":
         return "International"
-    if re.search(r"/news/national/[a-z-]+/", item["url"]):
-        return "State"
     if ABROAD.search(headline.replace("Who ", "").replace("who ", "")):
         return "International"
+    if item["feed"] in STATE_FEEDS or re.search(r"/news/(national/[a-z-]+|cities)/", item["url"]):
+        return "State"
     return "State" if STATES.search(headline) else "National"
 
 
