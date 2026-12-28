@@ -13,18 +13,27 @@ body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 'Source Sans 
 .in{max-width:720px;margin:auto;padding:0 20px}
 header{background:var(--field);padding:28px 0}
 header .in{display:flex;justify-content:space-between;align-items:center;gap:20px}
+[hidden]{display:none!important}
 h1,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.15;margin:0;text-wrap:balance}
 h1{font-size:clamp(26px,6vw,38px)}h3{font-size:19px;line-height:1.35}
 main section{padding-top:12px}
 p{margin:6px 0}small{font-size:15px;color:var(--soft)}
 article{padding:16px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
 a{color:var(--hot);text-underline-offset:3px}h3 a{color:inherit;text-decoration-color:var(--hot)}
-select{font:600 17px 'Source Sans 3',sans-serif;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:46px;padding:0 12px;max-width:100%;margin-top:24px}
+button{font:600 17px 'Source Sans 3',sans-serif;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px;min-height:48px;padding:0;cursor:pointer;touch-action:manipulation}
+button:disabled{color:var(--soft);opacity:.45;cursor:default}
+#pick{margin-top:20px}.row{display:grid;grid-template-columns:52px 1fr 52px;gap:8px}
+.row button:not(#date){font-size:26px;line-height:1}#date{font-size:18px}#date::after{content:' ▾';color:var(--hot)}
+#cal{border:1px solid var(--line);border-radius:10px;margin-top:8px;padding:10px}
+#cal .row{align-items:center;text-align:center;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:8px;text-align:center}
+.grid button{min-height:44px;border-color:transparent;background:var(--field)}.grid button:disabled{background:none}
+.grid button[aria-pressed=true]{background:var(--hot);color:var(--bg)}
 :focus-visible{outline:3px solid var(--hot);outline-offset:2px}
 footer{padding:28px 0 40px}
 </style></head><body>
 <header><div class="in"><h1>UPSC current affairs</h1></div></header>
-<main class="in"><select id="day" aria-label="Choose a day" hidden></select><section id="news"><p>Loading today's news</p></section></main>
+<main class="in"><div id="pick" hidden><div class="row"><button id="older" aria-label="Previous day">‹</button><button id="date" aria-expanded="false" aria-controls="cal"></button><button id="newer" aria-label="Next day">›</button></div><div id="cal" hidden></div></div><section id="news"><p>Loading today's news</p></section></main>
 <footer><p class="in"><small><strong>Made solely for learning and enlightenment. Free for personal study and non-commercial use only. No licence is offered for any other use.</strong> News links are picked automatically and belong to their owners. Not connected with UPSC.</small></p></footer>
 <script>
 {
@@ -43,12 +52,48 @@ const draw = d => {
     return story;
   }));
 };
-$('day').addEventListener('change', event => draw(days[event.target.value]));
+let now = 0, month;
+const label = (text, options) => at(text).toLocaleDateString('en-IN', options);
+const open = on => { $('cal').hidden = !on; $('date').setAttribute('aria-expanded', on); };
+const go = index => {
+  now = index;
+  $('date').textContent = label(days[now].day, { weekday: 'short', day: 'numeric', month: 'long' });
+  $('older').disabled = now >= days.length - 1;
+  $('newer').disabled = !now;
+  draw(days[now]);
+};
+const calendar = () => {
+  const [year, number] = month.split('-').map(Number), months = [...new Set(days.map(d => d.day.slice(0, 7)))], place = months.indexOf(month);
+  const step = (text, name, index) => {
+    const button = el('button', text);
+    button.setAttribute('aria-label', name);
+    button.disabled = !months[index];
+    button.addEventListener('click', () => { month = months[index]; calendar(); });
+    return button;
+  };
+  const head = el('div'), grid = el('div');
+  head.className = 'row';
+  grid.className = 'grid';
+  head.append(step('‹', 'Previous month', place + 1), el('span', label(`${month}-01`, { month: 'long', year: 'numeric' })), step('›', 'Next month', place - 1));
+  grid.append(...['M', 'T', 'W', 'T', 'F', 'S', 'S'].map(name => el('small', name)));
+  for (let i = 1; i <= new Date(year, number, 0).getDate(); i++) {
+    const day = `${month}-${String(i).padStart(2, '0')}`, index = days.findIndex(d => d.day === day), button = el('button', i);
+    if (i === 1) button.style.gridColumnStart = (at(day).getDay() + 6) % 7 + 1;
+    button.disabled = index < 0;
+    button.setAttribute('aria-label', label(day, { day: 'numeric', month: 'long' }));
+    button.setAttribute('aria-pressed', index === now);
+    button.addEventListener('click', () => { go(index); open(false); $('date').focus(); });
+    grid.append(button);
+  }
+  $('cal').replaceChildren(head, grid);
+};
+$('date').addEventListener('click', () => { month = days[now].day.slice(0, 7); calendar(); open($('cal').hidden); });
+$('older').addEventListener('click', () => { open(false); go(now + 1); });
+$('newer').addEventListener('click', () => { open(false); go(now - 1); });
 fetch('days.json', { cache: 'no-cache' }).then(reply => { if (!reply.ok) throw new Error(reply.status); return reply.json(); }).then(data => {
   days = data;
-  $('day').append(...days.map((d, i) => Object.assign(el('option', at(d.day).toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long' })), { value: i })));
-  $('day').hidden = false;
-  draw(days[0]);
+  $('pick').hidden = false;
+  go(0);
 }).catch(() => { $('news').replaceChildren(el('p', 'The news did not load. Refresh the page to try again.')); });
 }
 </script></body></html>
