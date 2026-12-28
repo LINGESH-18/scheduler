@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Daily 3D sensing links</title>
+<meta name="claude:search" content="A daily reading list of open-source projects and research papers on point clouds, LiDAR, 3D reconstruction, NeRF, RANSAC and mmWave radar. Pick a day, filter by topic or by projects and papers, search every saved day, and open the GitHub or arXiv link. It has a dark banner with a LiDAR scan of a street and two columns of links below. Also called a digest, a tracker or a news feed.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Saira:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1517);--ink:light-dark(#0b1d20,#e6f1ef);--soft:light-dark(#4b6063,#9db4b3);--line:light-dark(#d3dedd,#22363a);--field:light-dark(#eef5f3,#122226);--link:light-dark(#00606b,#6fe0d2);--hot:light-dark(#c8371b,#ff8a66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Saira,Inter,sans-serif;font-weight:600;line-height:1.05;margin:0}
+header{position:relative;background:#041316;color:#f1fbf8;height:clamp(240px,27vw,310px);overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+header::after{content:'';position:absolute;inset:0;background:linear-gradient(100deg,#041316 12%,#04131600 62%)}
+header div{position:relative;z-index:1;max-width:1240px;margin:auto;padding:clamp(20px,3vw,36px) max(16px,3vw)}
+h1{font-size:clamp(34px,5vw,52px)}
+header p{margin:8px 0 0;font-size:17px;max-width:44ch;text-shadow:0 0 8px #041316}
+main,footer{max-width:1240px;margin:auto;padding:0 max(16px,3vw)}
+form{display:flex;flex-wrap:wrap;gap:10px;padding:18px 0}
+button,select,input{font:inherit;color:inherit;min-height:44px;border:1px solid var(--line);border-radius:6px;background:var(--field);padding:0 14px}
+button{cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+fieldset{display:flex;flex-wrap:wrap;gap:6px;border:0;margin:0;padding:0}
+input{flex:1 1 200px}
+section{border-top:2px solid var(--ink);padding:22px 0 30px}
+h2{font-size:clamp(25px,3vw,32px)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:8px 40px}
+h3{font-size:15px;font-weight:600;color:var(--soft);margin:14px 0 0}
+ul{list-style:none;margin:0;padding:0}
+li{padding:13px 0;border-bottom:1px solid var(--line)}
+li:last-child{border-bottom:0}
+li a{color:var(--link);font-weight:600;font-size:17px;line-height:1.35;overflow-wrap:anywhere;text-underline-offset:3px}
+li p{margin:4px 0;max-width:62ch}
+small{font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:2px 14px}
+small b{color:var(--hot);font-weight:600}
+small a{font-size:14px}
+#state{padding:26px 0;color:var(--soft)}
+#state:empty{display:none}
+footer{padding-block:18px 40px;font-size:14px;color:var(--soft)}
+@media(max-width:600px){#tools fieldset:first-child{flex-wrap:nowrap;width:100%}#tools fieldset:first-child button{padding:0 10px}select{flex:1}}
+</style>
+</head>
+<body>
+<header>
+<canvas id="scan" role="img" aria-label="LiDAR scan of a street, coloured by height"></canvas>
+<div><h1>Daily 3D sensing links</h1><p id="lead">New projects and research papers, every day</p></div>
+</header>
+<main>
+<form id="tools">
+<fieldset aria-label="Day"><button type="button" id="older">Older</button><select id="day" aria-label="Choose a day"></select><button type="button" id="newer">Newer</button></fieldset>
+<fieldset id="kinds" aria-label="Type"></fieldset>
+<fieldset id="topics" aria-label="Topic"></fieldset>
+<input id="q" type="search" placeholder="Search all days" aria-label="Search all days">
+</form>
+<p id="state" role="status">Loading the list</p>
+<div id="list"></div>
+</main>
+<footer>Links come from GitHub search and arXiv. Descriptions come from the projects and papers. Items are picked automatically, so check a project before you run it. Star counts are from the day an item was listed.</footer>
+<script>
+{
+const $ = id => document.getElementById(id);
+const topics = [['point-cloud', 'Point cloud'], ['lidar', 'LiDAR'], ['3d-reconstruction', '3D reconstruction'], ['nerf', 'NeRF'], ['ransac', 'RANSAC'], ['mmwave-radar', 'mmWave radar']];
+const kinds = [['', 'All'], ['project', 'Projects'], ['paper', 'Papers']];
+const view = {day: '', topic: '', kind: '', q: ''};
+let items = [], days = [];
+const asDate = text => { const [y, m, d] = text.split('-').map(Number); return new Date(y, m - 1, d); };
+const longDate = text => asDate(text).toLocaleDateString(undefined, {weekday: 'short', day: 'numeric', month: 'short', year: 'numeric'});
+const shortDate = text => asDate(text).toLocaleDateString(undefined, {day: 'numeric', month: 'short', year: 'numeric'});
+const el = (tag, text, props = {}) => Object.assign(document.createElement(tag), text == null ? {} : {textContent: text}, props);
+const link = (text, url) => /^https:\/\/(github\.com|arxiv\.org)\//.test(url) ? el('a', text, {href: url, target: '_blank', rel: 'noopener'}) : el('span', text);
+const age = (from, to) => Math.round((asDate(to) - asDate(from)) / 864e5);
+
+const facts = item => {
+  const row = el('small');
+  const add = (text, tag = 'span') => row.append(el(tag, text));
+  if (view.q) add('Listed ' + shortDate(item.day));
+  if (item.kind === 'project') {
+    if (age(item.created, item.day) <= 45) add('New, created ' + shortDate(item.created), 'b');
+    else add('Updated ' + shortDate(item.updated));
+    add(item.stars.toLocaleString() + (item.stars === 1 ? ' star' : ' stars'));
+    if (item.language) add(item.language);
+  } else {
+    if (item.authors) add(item.authors);
+    add(shortDate(item.published));
+    if (item.code) row.append(link('Code', item.code));
+  }
+  return row;
+};
+
+const entry = item => {
+  const row = el('li');
+  row.append(link(item.title, item.url), el('p', item.note), facts(item));
+  return row;
+};
+
+const draw = () => {
+  const words = view.q.toLowerCase().split(/\s+/).filter(Boolean);
+  const shown = items.filter(item => (words.length ? words.every(word => (item.title + ' ' + item.note + ' ' + (item.authors || '')).toLowerCase().includes(word)) : item.day === view.day)
+    && (!view.topic || item.topic === view.topic) && (!view.kind || item.kind === view.kind));
+  const at = days.indexOf(view.day);
+  $('older').disabled = at < 0 || at >= days.length - 1;
+  $('newer').disabled = at <= 0;
+  $('day').value = view.day;
+  for (const group of ['topics', 'kinds']) for (const button of $(group).children) button.setAttribute('aria-pressed', button.value === view[group.slice(0, -1)]);
+  $('list').replaceChildren(...topics.flatMap(([id, name]) => {
+    const mine = shown.filter(item => item.topic === id);
+    if (!mine.length) return [];
+    const part = el('section'), cols = el('div', null, {className: 'cols'});
+    for (const [kind, label] of kinds.slice(1)) {
+      const some = mine.filter(item => item.kind === kind);
+      if (!some.length) continue;
+      const box = el('div'), list = el('ul');
+      list.append(...some.map(entry));
+      box.append(el('h3', label), list);
+      cols.append(box);
+    }
+    part.append(el('h2', name), cols);
+    return [part];
+  }));
+  $('state').textContent = shown.length ? '' : view.q ? 'No match in the saved days. Try a shorter word.' : 'Nothing listed for this choice. Try All, or an older day.';
+};
+
+const fill = (id, choices, key) => $(id).append(...choices.map(([value, name]) => {
+  const button = el('button', name, {type: 'button', value});
+  button.addEventListener('click', () => { view[key] = view[key] === value && key === 'topic' ? '' : value; draw(); });
+  return button;
+}));
+
+const start = async saved => {
+  try {
+    const reply = await fetch('digest.json');
+    if (!reply.ok) throw new Error(reply.status);
+    items = await reply.json();
+  } catch {
+    $('state').textContent = 'The list did not load. Reload the page to try again.';
+    return;
+  }
+  days = [...new Set(items.map(item => item.day))].sort().reverse();
+  $('day').append(...days.map(day => el('option', longDate(day), {value: day})));
+  Object.assign(view, {topic: saved?.topic || '', kind: saved?.kind || '', q: saved?.q || '', day: days[0] || ''});
+  $('q').value = view.q;
+  if (days.length) $('lead').textContent = 'New projects and research papers, every day. Last updated ' + longDate(days[0]);
+  draw();
+};
+
+fill('kinds', kinds, 'kind');
+fill('topics', topics, 'topic');
+$('tools').addEventListener('submit', event => event.preventDefault());
+$('q').addEventListener('input', event => { view.q = event.target.value.trim(); draw(); });
+$('day').addEventListener('change', event => { view.day = event.target.value; draw(); });
+$('older').addEventListener('click', () => { view.day = days[days.indexOf(view.day) + 1]; draw(); });
+$('newer').addEventListener('click', () => { view.day = days[days.indexOf(view.day) - 1]; draw(); });
+
+const scan = () => {
+  const canvas = $('scan'), ratio = Math.min(devicePixelRatio || 1, 2), w = canvas.clientWidth, h = canvas.clientHeight;
+  canvas.width = w * ratio; canvas.height = h * ratio;
+  const pen = canvas.getContext('2d');
+  pen.scale(ratio, ratio);
+  let seed = 7;
+  const rand = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const boxes = [];
+  for (let z = 4; z < 90; z += 9 + rand() * 5) for (const side of [-1, 1]) boxes.push([side * 15, side * 26, z, z + 7 + rand() * 4, 5 + rand() * 9]);
+  for (const [x, z] of [[-4.5, 9], [4.6, 14], [-4.4, 23], [4.5, 31], [-4.5, 42]]) boxes.push([x - 1, x + 1, z, z + 4.4, 1.6]);
+  const trees = [[-10, 13], [10, 20], [-10, 29], [10, 38], [-10, 50]];
+  const colour = y => { const t = Math.min(1, Math.max(0, y / 10)); return `hsl(${188 - 178 * t} ${70 + 20 * t}% ${46 + 14 * t}%)`; };
+  const plot = (x, y, z) => {
+    const px = w * .5 + x / z * w * .62, py = h * .6 - (y - 2.6) / z * w * .5;
+    if (px < 0 || px > w || py < 0 || py > h) return;
+    pen.fillStyle = colour(y); pen.globalAlpha = Math.min(1, .35 + 9 / z);
+    const size = Math.max(.9, Math.min(2.2, 16 / z));
+    pen.fillRect(px, py, size, size);
+  };
+  for (let ring = 0; ring < 72; ring++) {
+    const pitch = -.42 + ring * .0125;
+    for (let a = -1.15; a < 1.15; a += .0036) {
+      const dx = Math.sin(a), dz = Math.cos(a), dy = Math.tan(pitch);
+      let best = dy < 0 ? -2.6 / dy : 1e9;
+      for (const [x0, x1, z0, z1, top] of boxes) {
+        const lo = Math.min(x0, x1), hi = Math.max(x0, x1);
+        const near = Math.max(Math.min(lo / dx, hi / dx), z0 / dz), far = Math.min(Math.max(lo / dx, hi / dx), z1 / dz);
+        if (near > 0 && near < far && near < best && 2.6 + near * dy < top) best = near;
+      }
+      for (const [x, z] of trees) {
+        const along = x * dx + z * dz, off = Math.abs(x * dz - z * dx), y = 2.6 + along * dy;
+        const reach = y > 2.4 ? Math.sqrt(Math.max(0, 4 - (y - 4.4) ** 2)) : .18;
+        if (along > 0 && off < reach && along < best) best = along - Math.sqrt(reach * reach - off * off) * rand();
+      }
+      if (best > 95) continue;
+      const far = best * (1 + (rand() - .5) * .006);
+      plot(far * dx, Math.max(0, 2.6 + far * dy), Math.max(2, far * dz));
+    }
+  }
+};
+let width = 0;
+const resized = new ResizeObserver(() => { const now = $('scan').clientWidth; if (now !== width) { width = now; scan(); } });
+resized.observe($('scan'));
+
+const hot = window.claude?.hot;
+hot?.snapshot?.(() => ({topic: view.topic, kind: view.kind, q: view.q}));
+if (hot?.ready) hot.ready(start); else start(hot?.data);
+}
+</script>
+</body>
+</html>

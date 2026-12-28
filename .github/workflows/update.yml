@@ -1,0 +1,49 @@
+name: Daily update
+on:
+  schedule:
+    - cron: "47 0 * * *"
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: daily-update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update UPSC page
+        id: upsc
+        continue-on-error: true
+        run: python3 upsc/auto.py
+      - name: Update 3D page
+        id: sensing
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 3d/auto.py
+      - name: Save the new day
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add upsc 3d
+          git diff --cached --quiet || git commit -m "Daily update"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: pages
+        uses: actions/deploy-pages@v4
+      - name: Report a failed update
+        if: steps.upsc.outcome == 'failure' || steps.sensing.outcome == 'failure'
+        run: exit 1

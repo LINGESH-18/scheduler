@@ -1,0 +1,23 @@
+# Daily learning pages
+
+Two pages that update every morning on GitHub, without a computer of your own being on:
+
+- `upsc/`: topic, news links and practice questions
+- `3d/`: projects and papers on LiDAR, point clouds, 3D reconstruction, NeRF, RANSAC and mmWave radar
+
+## Set it up once
+
+1. Sign in to GitHub with your own personal account and create a **public** repository named `Lidar`. Leave it empty.
+2. Open **Settings > Pages** and set **Source** to **GitHub Actions**.
+3. On the repository's main page choose **uploading an existing file**. Drag in everything inside this folder, including the `.github` folder, and commit to `main`.
+4. Open **Actions > Daily update** and wait for the green tick, about 5 minutes. If it did not start, press **Run workflow**.
+5. Your links are `https://lingesh-18.github.io/Lidar/upsc/` and `https://lingesh-18.github.io/Lidar/3d/`.
+
+If `.github` did not upload, choose **Add file > Create new file**, name it `.github/workflows/update.yml`, and paste in the contents of that file.
+
+## Look after it
+
+- It runs at about 6:17 AM India time, with a second try at 9:47 AM. GitHub can start late.
+- If GitHub emails that the schedule was paused, open **Actions > Daily update** and enable it again.
+- To add questions, edit `upsc/bank.txt`: question, right answer, three wrong answers and the reason, separated by `|`. Groups `#0` to `#6` are Monday to Sunday.
+- The study plan is in `upsc/plan.json`. Exam dates are in `upsc/index.html`.
