@@ -1,8 +1,0 @@
-A finger game that shows what programming is.
-## The game
-Each finger sign stands for an item: coffee, tea, water, juice or cookies. The other hand shows how many.
-Example: "tea" on one hand and four fingers on the other means four cups of tea.
-## What it teaches
-- A ==symbol== can stand for a thing.
-- Once everyone knows the rule, a short sign gives a full instruction.
-- Programming is giving instructions using rules the computer already knows.

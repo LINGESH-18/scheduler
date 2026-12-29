@@ -1,7 +1,0 @@
-Why the world uses programs.
-## Main points
-- Programming is about getting things done ==very fast==.
-- We could live without it, but it makes life much simpler.
-- A program tells the computer exactly what to do, what not to do, and what to do when something goes wrong.
-## Example: one train journey
-Checking your ticket, tracking the train, watching a video, sending email, booking a taxi and paying by phone all use programs.

@@ -1,5 +1,0 @@
-What you need before you start.
-## Main points
-- No programming knowledge is needed.
-- You should be able to use a keyboard and mouse, and open a program.
-- Follow the instructions one step at a time.

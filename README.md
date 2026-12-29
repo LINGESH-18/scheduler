@@ -1,10 +1,9 @@
 # Daily learning pages
 
-Two pages update every morning on GitHub, without a computer of your own being on. The notes do not change by themselves:
+Two pages update every morning on GitHub, without a computer of your own being on:
 
 - `upsc/`: daily current affairs links
 - `3d/`: projects and papers on LiDAR, point clouds, 3D reconstruction, NeRF, RANSAC and mmWave radar
-- `nptel/`: notes for NPTEL lecture videos, by subject, shared under CC BY-NC-SA. Notes are in `nptel/courses/`; run `python nptel/build.py` after changing them
 
 ## Set it up once
 
@@ -18,7 +17,7 @@ If `.github` did not upload, choose **Add file > Create new file**, name it `.gi
 
 ## Look after it
 
-- It runs at about 6:17 AM India time, with a second try at 9:47 AM. GitHub can start late.
+- It tries every half hour from about 5:41 to 11:11 AM India time, then hourly until night. The first try that works saves the day and later tries skip it. GitHub can start late or miss a try.
 - If GitHub emails that the schedule was paused, open **Actions > Daily update** and enable it again.
 - The study plan is in `upsc/plan.json`. Exam dates are in `upsc/index.html`.
 

@@ -1,9 +1,0 @@
-Making a paper boat shows how to give good instructions.
-## Main points
-- The boat works only if every step is followed in the ==right order==.
-- If one step is unclear, you get a different shape, or no boat.
-- If the instructions are in a language the other person does not know, they cannot follow them.
-## For computers
-- Give clear steps with only ==one possible meaning==.
-- Use a language the computer understands.
-- It will then do them very fast.

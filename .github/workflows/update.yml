@@ -1,8 +1,8 @@
 name: Daily update
 on:
   schedule:
-    - cron: "47 0 * * *"
-    - cron: "17 4 * * *"
+    - cron: "11,41 0-5 * * *"
+    - cron: "23 6-17 * * *"
   workflow_dispatch:
   push:
     branches: [main]
