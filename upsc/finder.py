@@ -24,7 +24,7 @@ PAGE_DATA = ROOT / "days.json"
 INDIA = timezone(timedelta(hours=5, minutes=30))
 START = date(2026, 12, 28)
 PER_FEED = 14
-PAGE_DAYS = 60
+PAGE_DAYS = 400
 AGENT = {"User-Agent": "Mozilla/5.0 (compatible; daily-digest/1.0)"}
 
 HINDU = "https://www.thehindu.com/{}/feeder/default.rss"
@@ -77,6 +77,13 @@ def read_archive():
     if not ARCHIVE.exists():
         return []
     return [json.loads(line) for line in ARCHIVE.read_text(encoding="utf-8").splitlines() if line.strip()]
+
+
+def write_days(days):
+    days = sorted(days, key=lambda record: record["day"], reverse=True)
+    ARCHIVE.write_text("\n".join(json.dumps(day, ensure_ascii=False) for day in days) + "\n", encoding="utf-8")
+    page = [json.dumps({"day": day["day"], "news": day["news"]}, ensure_ascii=False) for day in days[:PAGE_DAYS]]
+    PAGE_DATA.write_text("[\n" + ",\n".join(page) + "\n]\n", encoding="utf-8")
 
 
 def plan_for(day):
@@ -242,10 +249,8 @@ def save(now):
             "published": source["published"],
         })
     parts = {key: lesson[key] for key in ("points", "mcq", "csat", "mains")}
-    days = sorted([{"day": payload["day"], **payload["plan"], "news": news, **parts}, *older], key=lambda day: day["day"], reverse=True)
-    lines = [json.dumps(day, ensure_ascii=False) for day in days]
-    ARCHIVE.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    PAGE_DATA.write_text("[\n" + ",\n".join(lines[:PAGE_DAYS]) + "\n]\n", encoding="utf-8")
+    days = [{"day": payload["day"], **payload["plan"], "news": news, **parts}, *older]
+    write_days(days)
     log.info("saved %s with %d news items, page holds %d days", payload["day"], len(news), min(len(days), PAGE_DAYS))
     return 0
 

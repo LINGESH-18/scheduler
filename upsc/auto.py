@@ -24,12 +24,13 @@ KEYWORDS = [
     ("History and culture", ["Prelims", "GS1"], r"temple|heritage|archaeolog|ancient|festival|unesco"),
     ("Polity", ["Prelims", "GS2"], r"parliament|court|\bbill\b|constitution|election|governor|\bact\b|commission|panel|rights|scheme|ministry"),
 ]
-NOISE = re.compile(r"\blive\b|quiz|\bwatch\b|horoscope|aspirants|topper|answers with|killed|injured|arrest|cricket|\bfilm\b|membership drive|protest week", re.I)
+NOISE = re.compile(r"\blive\b|quiz|\bwatch\b|horoscope|aspirants|topper|answers with|killed|injured|arrest|cricket|\bfilm\b|\bmcqs?\b|answer practice|membership drive|protest week", re.I)
+ROUND_UP = re.compile(r"upsc key", re.I)
 LIMITS = {"Indian Express, UPSC": 3, "Indian Express, Explained": 3, "The Hindu, Editorial": 2, "The Hindu, National": 4, "The Hindu, World": 4}
 SCOPE_LIMITS = {"National": 8, "International": 5, "State": 5}
 STATES = re.compile(r"\b(andhra|arunachal|assam|bihar|chhattisgarh|delhi|goa|gujarat|haryana|himachal|jharkhand|karnataka|keralam?|madhya pradesh|maharashtra|manipur|meghalaya|mizoram|nagaland|odisha|punjab|rajasthan|sikkim|tamil nadu|t\.n\.|telangana|tripura|uttar pradesh|uttarakhand|(?:west )?bengal|jammu|kashmir|j&k|ladakh|lakshadweep|puducherry|andaman|nicobar)\b", re.I)
 STATE_FEEDS = {f"The Hindu, {name}" for name in ("Tamil Nadu", "Karnataka", "Kerala", "Andhra Pradesh", "Telangana", "Other States")}
-ABROAD = re.compile(r"\b(u\.?s\.?a?|america|trump|china|chinese|pakistan|bangladesh|dhaka|hasina|sri lankan?|nepal|bhutan|myanmar|maldives|afghanistan|russian?|ukraine|israel|gaza|iran|iraq|syria|saudi|japan|korean?|canada|cuba|u\.?k\.?|britain|european?|eu|france|germany|spain|africa|brazil|australia|u\.?n\.?|who|imf|wto|g20|brics|quad|nato|world bank)\b", re.I)
+ABROAD = re.compile(r"\b(u\.?s\.?a?|america|trump|china|chinese|pakistan|bangladesh|dhaka|hasina|sri lankan?|nepal|bhutan|myanmar|maldives|afghanistan|russian?|ukraine|israel|gaza|iran|iraq|syria|saudi|japan|korean?|canada|cuba|u\.?k\.?|britain|european?|eu|france|germany|spain|africa|brazil|australia|u\.?n\.?|who|hormuz|west asia|houthis?|taiwan|philippines|venezuela|imf|wto|g20|brics|quad|nato|world bank)\b", re.I)
 STATE_NEWS = re.compile(r"drought|flood|cyclone|water|river|dam\b|pollut|forest|wildlife|tiger|elephant|tribal|tribe|outbreak|fever|nipah|disease|health scheme|\bbill\b|policy|scheme|census|reservation|heritage|archaeolog|inscription|\bgi tag\b|subsidy|crop|farmers|irrigation|solar|high court|panchayat|municipal|award|budget|literacy|jallikattu|fishermen", re.I)
 LOCAL_NOISE = re.compile(r"\bheld\b|ganja|robber|accident|seized|gambling|\braid|protest week|demand to|statue|party|congress|bjp|\btdp\b|dmk|\bvs\b|festive|temple crowd", re.I)
 MAINS = [
@@ -52,6 +53,8 @@ MAINS_POINTS = [
 
 def find_scope(item):
     headline = item["headline"]
+    if ROUND_UP.match(headline):
+        return "National"
     if "/international/" in item["url"] or item["feed"] == "The Hindu, World":
         return "International"
     if ABROAD.search(headline.replace("Who ", "").replace("who ", "")):
@@ -62,6 +65,8 @@ def find_scope(item):
 
 
 def classify(item):
+    if ROUND_UP.match(item["headline"]):
+        return "All subjects", ["Prelims", "GS2", "GS3"]
     if item["feed"] in FEED_SUBJECTS:
         return FEED_SUBJECTS[item["feed"]]
     text = f"{item['headline']} {item['about']}".lower()
@@ -73,7 +78,7 @@ def classify(item):
 
 def pick_news(items):
     chosen, counts, scopes = [], {}, dict.fromkeys(SCOPE_LIMITS, 0)
-    for item in items:
+    for item in sorted(items, key=lambda entry: not ROUND_UP.match(entry["headline"])):
         group, scope = classify(item), find_scope(item)
         if scopes[scope] >= SCOPE_LIMITS[scope]:
             continue
@@ -162,10 +167,7 @@ def main():
         "mcq": pick_questions(day, rng), "csat": csat_question(rng),
         "mains": {"q": f"{plan['topic']}: {prompt[0].lower()}{prompt[1:]}.", "paper": paper, "points": MAINS_POINTS},
     }
-    days = sorted([lesson, *older], key=lambda record: record["day"], reverse=True)
-    lines = [json.dumps(record, ensure_ascii=False) for record in days]
-    finder.ARCHIVE.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    finder.PAGE_DATA.write_text("[\n" + ",\n".join(lines[:finder.PAGE_DAYS]) + "\n]\n", encoding="utf-8")
+    finder.write_days([lesson, *older])
     finder.log.info("saved %s with %d news links", day, len(lesson["news"]))
     return 0
 
