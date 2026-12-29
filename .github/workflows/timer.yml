@@ -1,0 +1,21 @@
+name: Timer
+on:
+  schedule:
+    - cron: "7,27,47 * * * *"
+  workflow_dispatch:
+permissions:
+  actions: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TZ: Asia/Kolkata
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Start the update if today is missing
+        run: |
+          if [ "$(date +%-H)" -lt 5 ]; then echo "Too early"; exit 0; fi
+          curl -sSf "https://raw.githubusercontent.com/${{ github.repository }}/main/upsc/days.json" -o days.json
+          if grep -q "\"day\": \"$(date +%F)\"" days.json; then echo "Today is saved"; exit 0; fi
+          gh workflow run update.yml --repo "${{ github.repository }}" --ref main

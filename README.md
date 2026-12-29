@@ -17,7 +17,7 @@ If `.github` did not upload, choose **Add file > Create new file**, name it `.gi
 
 ## Look after it
 
-- It tries every half hour from about 5:41 to 11:11 AM India time, then hourly until night. The first try that works saves the day and later tries skip it. GitHub can start late or miss a try.
+- It tries every half hour from about 5:41 to 11:11 AM India time, then hourly until night. The first try that works saves the day and later tries skip it. GitHub can start late or miss a try. A second timer, `timer.yml`, checks three times an hour and starts the update if today is missing.
 - If GitHub emails that the schedule was paused, open **Actions > Daily update** and enable it again.
 - The study plan is in `upsc/plan.json`. Exam dates are in `upsc/index.html`.
 
